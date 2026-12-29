@@ -21,3 +21,5 @@ Este repositório é **público**. Nunca publique aqui:
 - Backups pessoais (`aponia-backup-*.json`), bancos SQLite (`.db`) ou progresso/anotações pessoais.
 - Chaves privadas (`.pem`, `.key`, `.jks`), tokens, credenciais ou arquivos `.env`.
 - Materiais sem autorização para distribuição pública.
+
+Consulte o [guia de publicação e validação](docs/PUBLISHING.md) para atualizar o acervo ou o canal OTA.

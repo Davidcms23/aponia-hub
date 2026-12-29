@@ -53,6 +53,9 @@ class HubTest(unittest.TestCase):
             self.change(self.catalog, lambda data: data["items"][0].update({key: value}),
                         key)
 
+    def test_invalid_version(self):
+        self.change(self.catalog, lambda data: data["items"][0].update(version="1.0.0-01"), "versão")
+
     def test_privacy(self):
         for key in ("nota", "fsrs_states", "revlog", "accessToken"):
             self.change(self.material, lambda data: data["subject"].update({key: "x"}), "privado")
@@ -85,6 +88,12 @@ class HubTest(unittest.TestCase):
         validate(self.root)
         for key, value in (("sha256", "0"*64), ("sizeBytes", 1), ("nativeApiVersion", 2)):
             self.change(manifest, lambda data: data.update({key: value}), key)
+        with ZipFile(path, "a") as archive:
+            archive.writestr(".hidden", "x")
+        with self.assertRaisesRegex(ValueError, "inseguro"):
+            validate(self.root)
+        with ZipFile(path, "w") as archive:
+            archive.writestr("index.html", "ok")
         with ZipFile(path, "a") as archive:
             archive.writestr("app.apk", "x")
         with self.assertRaisesRegex(ValueError, "proibido"):

@@ -30,6 +30,10 @@ def audit(name, data):
     check(not data.startswith((b"SQLite format 3", b"\x7fELF", b"MZ", b"!<arch>")), name)
 
 
+def invalid_number(value):
+    raise ValueError(f"número JSON inválido: {value}")
+
+
 def safe_object(pairs):
     obj = {}
     for key, value in pairs:
@@ -42,7 +46,8 @@ def safe_object(pairs):
 
 def read(path, kind):
     try:
-        data = json.loads(path.read_text(encoding="utf8"), object_pairs_hook=safe_object)
+        data = json.loads(path.read_text(encoding="utf8"), object_pairs_hook=safe_object,
+                          parse_constant=invalid_number)
         check(isinstance(data, dict) and data.get("format") == "aponia." + kind, "format")
         check(type(data.get("schemaVersion")) is int and data["schemaVersion"] == 1, "schemaVersion")
         return data
@@ -71,8 +76,11 @@ def integer(n, key, low=0, high=2**63-1):
 
 
 def version(value):
-    check(isinstance(value, str) and re.fullmatch(
-        r"(?:0|[1-9]\d*)(?:\.(?:0|[1-9]\d*)){2}(?:-[\w.-]+)?(?:\+[\w.-]+)?", value), "versão")
+    number = r"(?:0|[1-9][0-9]*)"
+    pre = rf"(?:{number}|[0-9]*[a-zA-Z-][a-zA-Z0-9-]*)"
+    build = r"[a-zA-Z0-9-]+"
+    pattern = rf"{number}\.{number}\.{number}(-{pre}(\.{pre})*)?(\+{build}(\.{build})*)?"
+    check(isinstance(value, str) and re.fullmatch(pattern, value), "versão")
 
 
 def register(obj, seen):
@@ -170,13 +178,15 @@ def bundle(path):
         check("index.html" in archive.namelist(), "index.html ausente")
         for entry in entries:
             name = entry.filename
-            check(not name.startswith("/") and "\\" not in name and ".." not in name.split("/")
+            hidden = any(part.startswith(".") for part in name.split("/"))
+            check(not name.startswith("/") and "\\" not in name and not hidden
                   and entry.external_attr >> 28 != 10, "caminho ZIP inseguro")
             payload = archive.read(entry)
             audit(name, payload)
             check(not payload.startswith(b"PK\x03\x04"), "arquivo ZIP aninhado")
             if name.lower().endswith(".json"):
-                json.loads(payload, object_pairs_hook=safe_object)
+                json.loads(payload, object_pairs_hook=safe_object,
+                          parse_constant=invalid_number)
 
 
 def ota(folder):
