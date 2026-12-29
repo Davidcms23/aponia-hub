@@ -1,12 +1,12 @@
 {
   "format": "aponia.ota",
   "schemaVersion": 1,
-  "webVersion": "2026.12.29.4",
+  "webVersion": "2026.12.29.5",
   "nativeApiVersion": 1,
   "minAppVersion": "0.1.0",
-  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.29.4.zip",
-  "sha256": "19befa654db7c913b4e0cb1f7ab099795f7da302a8377b00ade7f7ba67ab4383",
-  "sizeBytes": 674953,
-  "releasedAt": "2026-12-29T22:58:45Z",
-  "notes": "Relíquias, Marcos e Títulos com sprites no Personagem, Arquétipo no radar, Biblioteca em Matérias e Plano/Estatísticas repaginados."
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.29.5.zip",
+  "sha256": "20b0f1103cb3436cae7da2b925f4d0ac0ed4c2020f97d7e051ada99f07ce7028",
+  "sizeBytes": 677842,
+  "releasedAt": "2026-12-29T23:38:09Z",
+  "notes": "Foto do Personagem, selo Nv. X com cor própria, até 3 medalhões em miniatura, destaque do Perfil e edição pessoal no Android."
 }
