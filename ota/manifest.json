@@ -1,12 +1,12 @@
 {
   "format": "aponia.ota",
   "schemaVersion": 1,
-  "webVersion": "2026.12.29.2",
+  "webVersion": "2026.12.29.3",
   "nativeApiVersion": 1,
   "minAppVersion": "0.1.0",
-  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.29.2.zip",
-  "sha256": "b48ae6553bbff64d1a115ba3ea56026f3120a6b1b7ad864ec5009ec4cdbe289d",
-  "sizeBytes": 532940,
-  "releasedAt": "2026-12-29T20:38:41Z",
-  "notes": "Configurações separadas do Perfil, botão X nos popovers, radar 0–99, Estudo e links da Biblioteca."
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.29.3.zip",
+  "sha256": "71f0378000374dd6bdb0a073b93bbbfbeafdf8c082939cd90f0d0788370d7f41",
+  "sizeBytes": 532957,
+  "releasedAt": "2026-12-29T21:04:32Z",
+  "notes": "Ordem Lótus → Perfil → Config no PC; Lótus → Perfil no Android (Config dentro do Perfil)."
 }
