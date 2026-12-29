@@ -40,22 +40,34 @@ function counts(cards, quizzes) {
     quizzes + (quizzes === 1 ? " questão" : " questões");
 }
 
+const PREVIEW_LIMIT = 20;
+
 function modulePreview(module) {
   const { cards = [], quizzes = [] } = module;
   const details = node("details");
   details.append(node("summary", module.titulo + " · " + counts(cards.length, quizzes.length)));
   const numbers = new Map(cards.map((card, i) => [card.id, i + 1]));
   const fronts = node("ol");
-  for (const card of cards) fronts.append(node("li", card.frente));
+  for (const card of cards.slice(0, PREVIEW_LIMIT)) fronts.append(node("li", card.frente));
   const questions = node("ol");
-  for (const quiz of quizzes) {
+  for (const quiz of quizzes.slice(0, PREVIEW_LIMIT)) {
     const row = node("li", quiz.enunciado);
-    const links = quiz.cardIds?.map(id => numbers.get(id));
+    const links = quiz.cardIds?.map(id => numbers.get(id)).filter(Boolean);
     row.append(node("small", links?.length ? "Cards relacionados · " + links.join(", ") : "Ordem sequencial"));
     questions.append(row);
   }
-  if (cards.length) details.append(node("b", "Cards"), fronts);
-  if (quizzes.length) details.append(node("b", "Questões"), questions);
+  if (cards.length) {
+    details.append(node("b", "Cards"), fronts);
+    if (cards.length > PREVIEW_LIMIT) {
+      details.append(node("small", `Mostrando ${PREVIEW_LIMIT} de ${cards.length} cards (todos estão no JSON).`));
+    }
+  }
+  if (quizzes.length) {
+    details.append(node("b", "Questões"), questions);
+    if (quizzes.length > PREVIEW_LIMIT) {
+      details.append(node("small", `Mostrando ${PREVIEW_LIMIT} de ${quizzes.length} questões (todas estão no JSON).`));
+    }
+  }
   return details;
 }
 

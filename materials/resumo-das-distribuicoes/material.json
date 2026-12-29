@@ -1,0 +1,4359 @@
+{
+  "format": "aponia.material",
+  "schemaVersion": 1,
+  "sourceId": "resumo-das-distribuicoes",
+  "contentVersion": "1.0.0",
+  "exportedAt": "2026-12-29T19:08:53Z",
+  "minAppVersion": "0.1.0",
+  "metadata": {
+    "title": "Resumo das Distribuições",
+    "description": "Flashcards de referência rápida sobre distribuições discretas e contínuas de probabilidade (esperança, variância, propriedades e fórmulas em LaTeX).",
+    "category": "Estatística",
+    "author": "Davidcms23",
+    "language": "pt-BR",
+    "license": "Uso educacional",
+    "tags": [
+      "estatistica",
+      "probabilidade",
+      "distribuicoes",
+      "latex"
+    ]
+  },
+  "subject": {
+    "id": "6034bc47-ecfc-4fff-9395-f926e73a49bd",
+    "nome": "Resumo das Distribuições",
+    "nomeCurto": "Resumo das Distribuições",
+    "sigla": "RD",
+    "termoWiki": "Distribuições de Probabilidade",
+    "aliases": [],
+    "metaNovosDia": 15,
+    "limiteProvacao": 20,
+    "modulos": [
+      {
+        "id": "0aa77a7e-2091-4cc9-92bd-1b3ff89e3251",
+        "numero": 1,
+        "titulo": "Único",
+        "ordem": 0,
+        "cards": [
+          {
+            "id": "d8c02c32-a9a4-4782-89a0-d3826c4e7b33",
+            "numero": 1,
+            "ordem": 0,
+            "frente": "Dada $X \\sim N(\\mu, \\sigma^2)$, quais são a esperança $\\mathbb{E}(X)$, a mediana $\\text{Med}(X)$ e a moda $\\text{Mo}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\text{Med}(X) = \\text{Mo}(X) = \\mu$",
+            "tags": [
+              "normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "8408afd3-5a06-47ed-806e-71dd58bd1238",
+            "numero": 2,
+            "ordem": 1,
+            "frente": "Dada $X \\sim N(\\mu, \\sigma^2)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\sigma^2$",
+            "tags": [
+              "normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "63e1d7cd-eaf1-4d20-938a-0b545799e7cd",
+            "numero": 3,
+            "ordem": 2,
+            "frente": "Considere $X \\sim N(\\mu, \\sigma^2)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{1}{\\sigma\\sqrt{2\\pi}}\\exp\\left\\{-\\frac{(x-\\mu)^2}{2\\sigma^2}\\right\\}I_{(-\\infty,\\infty)}(x)$",
+            "tags": [
+              "normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c1ed671b-8b1f-4046-b14e-b0038b2f258b",
+            "numero": 4,
+            "ordem": 3,
+            "frente": "Dada $X \\sim N(\\mu, \\sigma^2)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = e^{\\mu t + \\sigma^2\\frac{t^2}{2}}$",
+            "tags": [
+              "normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "68fe0920-e201-4a06-8544-2f794e9a4e4e",
+            "numero": 5,
+            "ordem": 4,
+            "frente": "Dada $X \\sim N(\\mu, \\sigma^2)$, quais são o coeficiente de assimetria $A(X)$ e o excesso de curtose $K(X)$?",
+            "verso": "$A(X) = K(X) = 0$",
+            "tags": [
+              "normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4bb044eb-591c-4745-aa69-909d55206e75",
+            "numero": 6,
+            "ordem": 5,
+            "frente": "Dada $X \\sim N(\\mu, \\sigma^2)$, qual é o $k$-ésimo momento central $\\mathbb{E}[(X-\\mathbb{E}(X))^k]$?",
+            "verso": "$\\mathbb{E}[(X-\\mathbb{E}(X))^k] = \\frac{\\sigma^k k!}{2^{k/2}(k/2)!}I_{\\{2,4,6,\\dots\\}}(k)$",
+            "tags": [
+              "normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "96c1ad10-dd21-401b-9285-bf9c8ee2a025",
+            "numero": 7,
+            "ordem": 6,
+            "frente": "Se $X \\sim N(\\mu,\\sigma^2)$, qual distribuição segue $Y = \\frac{X-\\mu}{\\sigma}$?",
+            "verso": "$Y \\sim N(0,1)$",
+            "tags": [
+              "normal",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "03336425-fe8a-4316-9825-b1494960b654",
+            "numero": 8,
+            "ordem": 7,
+            "frente": "Se $X_1, \\dots, X_n \\stackrel{\\text{i.i.d.}}{\\sim} N(\\mu,\\sigma^2)$, qual distribuição segue a combinação linear $Y = \\sum_{i=1}^n a_i X_i$?",
+            "verso": "$Y \\sim N\\left(\\mu\\sum_{i=1}^n a_i,\\; \\sigma^2\\sum_{i=1}^n a_i^2\\right)$",
+            "tags": [
+              "normal",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "5e5de2f5-0af7-46e4-925d-f826b46c5aac",
+            "numero": 9,
+            "ordem": 8,
+            "frente": "Se $X_1, \\dots, X_n \\stackrel{\\text{i.i.d.}}{\\sim} N(0,1)$, qual distribuição segue $Y = \\sum_{i=1}^n X_i^2$?",
+            "verso": "$Y \\sim \\chi^2_{(n)}$",
+            "tags": [
+              "normal",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ff0b5152-cce7-4021-96cd-17d86325c00f",
+            "numero": 10,
+            "ordem": 9,
+            "frente": "Se $X_1, X_2 \\stackrel{\\text{i.i.d.}}{\\sim} N(0,1)$, qual distribuição segue a razão $Y = \\frac{X_1}{X_2}$?",
+            "verso": "$Y \\sim Ca(0,1)$",
+            "tags": [
+              "normal",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4aa28ede-3b4d-4eba-b586-ae9109a0ac4b",
+            "numero": 11,
+            "ordem": 10,
+            "frente": "Dada $X \\sim \\text{Bin}(n,p)$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = np$",
+            "tags": [
+              "binomial",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4f149b82-6bc3-4abb-b83e-ca7d78617659",
+            "numero": 12,
+            "ordem": 11,
+            "frente": "Dada $X \\sim \\text{Bin}(n,p)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = np(1-p)$",
+            "tags": [
+              "binomial",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1146b114-ca91-49ac-a072-ba765539285e",
+            "numero": 13,
+            "ordem": 12,
+            "frente": "Considere $X \\sim \\text{Bin}(n,p)$. Qual é a função de massa de probabilidade $\\mathbb{P}(X=x)$?",
+            "verso": "$\\mathbb{P}(X=x) = \\binom{n}{x}p^x(1-p)^{n-x}I_{\\{0,\\dots,n\\}}(x)$",
+            "tags": [
+              "binomial",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9e7be84a-e820-4102-96b0-d82ab5a333a1",
+            "numero": 14,
+            "ordem": 13,
+            "frente": "Dada $X \\sim \\text{Bin}(n,p)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = (pe^t + 1 - p)^n$",
+            "tags": [
+              "binomial",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0bddd22e-b4d3-491e-b489-8675c5a34124",
+            "numero": 15,
+            "ordem": 14,
+            "frente": "Dada $X \\sim \\text{Bin}(n,p)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\begin{cases} \\lfloor(n+1)p\\rfloor, & \\text{se } (n+1)p \\notin \\mathbb{Z}^+ \\\\ (n+1)p \\text{ e } (n+1)p-1, & \\text{se } (n+1)p \\in \\mathbb{Z}^+ \\\\ n, & \\text{se } p=1 \\\\ 0, & \\text{se } p=0 \\end{cases}$",
+            "tags": [
+              "binomial",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "6f4dfe51-ac76-4e28-ab1a-af26b7f19d8f",
+            "numero": 16,
+            "ordem": 15,
+            "frente": "Dada $X \\sim \\text{Bin}(n,p)$, qual é o valor de $\\mathbb{E}\\left[\\frac{X!(n-k)!}{(X-k)!n!}\\right]$?",
+            "verso": "$\\mathbb{E}\\left[\\frac{X!(n-k)!}{(X-k)!n!}\\right] = p^k$",
+            "tags": [
+              "binomial",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "347862f1-7bc1-49fa-97a0-c54c0d01bfdd",
+            "numero": 17,
+            "ordem": 16,
+            "frente": "Dada $X \\sim \\text{Bin}(n,p)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{1-2p}{\\sqrt{np(1-p)}}$",
+            "tags": [
+              "binomial",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f19e8be3-323d-4086-b576-cf938603990d",
+            "numero": 18,
+            "ordem": 17,
+            "frente": "Dada $X \\sim \\text{Bin}(n,p)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{1-6p(1-p)}{np(1-p)}$",
+            "tags": [
+              "binomial",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "19f907de-d2f2-473a-81a0-1850497c3951",
+            "numero": 19,
+            "ordem": 18,
+            "frente": "A distribuição $\\text{Bin}(1,p)$ equivale a qual distribuição?",
+            "verso": "$X \\sim \\text{Bernoulli}(p)$",
+            "tags": [
+              "binomial",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4b5e173f-b525-4fbc-a397-dc4ec1a132a7",
+            "numero": 20,
+            "ordem": 19,
+            "frente": "Se $X_1, \\dots, X_n \\stackrel{\\text{i.i.d.}}{\\sim} \\text{Bernoulli}(p)$, qual distribuição segue a soma $Y = \\sum_{i=1}^n X_i$?",
+            "verso": "$Y \\sim \\text{Bin}(n,p)$",
+            "tags": [
+              "binomial",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9c979b64-cf1d-4ff1-a4e9-91a2e27080c7",
+            "numero": 21,
+            "ordem": 20,
+            "frente": "Se $X_1, \\dots, X_n$ são independentes com $X_i \\sim \\text{Bin}(n_i,p)$, qual distribuição segue $Y = \\sum_{i=1}^n X_i$?",
+            "verso": "$Y \\sim \\text{Bin}\\left(\\sum_{i=1}^n n_i,\\; p\\right)$",
+            "tags": [
+              "binomial",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4e989e89-021c-4664-9e3a-3849a126f9a1",
+            "numero": 22,
+            "ordem": 21,
+            "frente": "Dada $X \\sim Po(\\lambda)$, quais são a esperança $\\mathbb{E}(X)$ e a variância $\\text{Var}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\text{Var}(X) = \\lambda$",
+            "tags": [
+              "poisson",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "69c9ec5c-8cdd-4be2-b7a8-30bb1d07bed3",
+            "numero": 23,
+            "ordem": 22,
+            "frente": "Considere $X \\sim Po(\\lambda)$. Qual é a função de massa de probabilidade $\\mathbb{P}(X=x)$?",
+            "verso": "$\\mathbb{P}(X=x) = \\frac{\\lambda^x e^{-\\lambda}}{x!}I_{\\{0,1,\\dots\\}}(x)$",
+            "tags": [
+              "poisson",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1354d611-b3f9-475f-bfa6-3231752c103e",
+            "numero": 24,
+            "ordem": 23,
+            "frente": "Dada $X \\sim Po(\\lambda)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = e^{\\lambda(e^t-1)}$",
+            "tags": [
+              "poisson",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a06cb899-84c7-4e7b-af34-09d29fba3d63",
+            "numero": 25,
+            "ordem": 24,
+            "frente": "Dada $X \\sim Po(\\lambda)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\begin{cases} \\lfloor\\lambda\\rfloor, & \\text{se } \\lambda \\notin \\mathbb{Z}^+ \\\\ \\lambda \\text{ e } \\lambda-1, & \\text{se } \\lambda \\in \\mathbb{Z}^+ \\end{cases}$",
+            "tags": [
+              "poisson",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "114e4f84-26ce-4f04-980e-3cced190e0e5",
+            "numero": 26,
+            "ordem": 25,
+            "frente": "Dada $X \\sim Po(\\lambda)$, qual é o $k$-ésimo momento fatorial $\\mathbb{E}\\left[\\frac{X!}{(X-k)!}\\right]$?",
+            "verso": "$\\mathbb{E}\\left[\\frac{X!}{(X-k)!}\\right] = \\lambda^k$",
+            "tags": [
+              "poisson",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "eeba8ad8-0ad3-4669-ba72-d47ac4d7c06b",
+            "numero": 27,
+            "ordem": 26,
+            "frente": "Dada $X \\sim Po(\\lambda)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\lambda^{-1/2}$",
+            "tags": [
+              "poisson",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "32d9b6b0-1ec1-4758-b70f-2f694c426aa9",
+            "numero": 28,
+            "ordem": 27,
+            "frente": "Dada $X \\sim Po(\\lambda)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\lambda^{-1}$",
+            "tags": [
+              "poisson",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "8c775baa-0134-4666-a55f-a2d7e2a28531",
+            "numero": 29,
+            "ordem": 28,
+            "frente": "Se $X_1, \\dots, X_n \\stackrel{\\text{i.i.d.}}{\\sim} Po(\\lambda)$, qual distribuição segue a soma $Y = \\sum_{i=1}^n X_i$?",
+            "verso": "$Y \\sim Po(n\\lambda)$",
+            "tags": [
+              "poisson",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "3554a2b9-c7f2-43ed-8d07-99c5d0c8db59",
+            "numero": 30,
+            "ordem": 29,
+            "frente": "Se $X \\sim \\text{Bin}(n,p)$ com $\\lambda = np$, para qual distribuição $X$ converge em distribuição quando $n \\to \\infty$?",
+            "verso": "$X \\xrightarrow{d} Po(\\lambda)$",
+            "tags": [
+              "poisson",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "75e7b581-f221-4039-91a0-304cdcfae74c",
+            "numero": 31,
+            "ordem": 30,
+            "frente": "Se $X_1, \\dots, X_n$ são independentes com $X_i \\sim Po(\\lambda_i)$, qual é a distribuição condicional de $X_i \\mid \\left(\\sum_{j=1}^n X_j = k\\right)$?",
+            "verso": "$\\text{Bin}\\left(k,\\; \\frac{\\lambda_i}{\\sum_{j=1}^n \\lambda_j}\\right)$",
+            "tags": [
+              "poisson",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "026b06a2-4106-4481-bda2-63d3596c5c74",
+            "numero": 32,
+            "ordem": 31,
+            "frente": "Se $X_1, X_2, \\dots$ são independentes com $X_i \\sim Po(p^i/i)$, qual distribuição segue $Y = \\sum_{i=1}^\\infty i X_i$?",
+            "verso": "$Y \\sim G_0(1-p)$",
+            "tags": [
+              "poisson",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9b36b7c7-20ac-4c5a-a13e-b9b91e2d63e6",
+            "numero": 33,
+            "ordem": 32,
+            "frente": "Dada $X \\sim Exp(\\lambda)$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\frac{1}{\\lambda}$",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9c563978-f63a-4700-8173-17c32bc91663",
+            "numero": 34,
+            "ordem": 33,
+            "frente": "Dada $X \\sim Exp(\\lambda)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{1}{\\lambda^2}$",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d8642ceb-0f36-4bb3-9592-d6c1d10ffe1a",
+            "numero": 35,
+            "ordem": 34,
+            "frente": "Considere $X \\sim Exp(\\lambda)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\lambda\\exp\\{-\\lambda x\\}I_{(0,\\infty)}(x)$",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2185d704-6c52-456d-9eb8-4a4d6fafd7f7",
+            "numero": 36,
+            "ordem": 35,
+            "frente": "Considere $X \\sim Exp(\\lambda)$. Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = (1 - \\exp\\{-\\lambda x\\})I_{[0,\\infty)}(x)$",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "13d2f413-e267-47f8-b8c1-9af86ef0719c",
+            "numero": 37,
+            "ordem": 36,
+            "frente": "Dada $X \\sim Exp(\\lambda)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\frac{\\lambda}{\\lambda-t}$, para $t < \\lambda$.",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "dafce916-78ca-4f6a-93d3-4e753ced92af",
+            "numero": 38,
+            "ordem": 37,
+            "frente": "Dada $X \\sim Exp(\\lambda)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = 0$",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "46e196fd-170c-40ae-bae2-55efb63b6d14",
+            "numero": 39,
+            "ordem": 38,
+            "frente": "Dada $X \\sim Exp(\\lambda)$, qual é a mediana $\\text{Med}(X)$?",
+            "verso": "$\\text{Med}(X) = \\frac{\\ln 2}{\\lambda}$",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "25c9c60d-85a5-4e31-bcba-6ca8946475d7",
+            "numero": 40,
+            "ordem": 39,
+            "frente": "Dada $X \\sim Exp(\\lambda)$, qual é o quantil $x_p$?",
+            "verso": "$x_p = \\frac{-\\ln(1-p)}{\\lambda}$",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1c6591a7-da64-40e9-9a2a-054e032a217c",
+            "numero": 41,
+            "ordem": 40,
+            "frente": "Dada $X \\sim Exp(\\lambda)$, qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\frac{k!}{\\lambda^k}$",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "bf066073-3c58-4b37-a6d1-aa1ce9f70f2d",
+            "numero": 42,
+            "ordem": 41,
+            "frente": "Dada $X \\sim Exp(\\lambda)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = 2$",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b3ae2f76-1177-4ddd-bfd1-f6f4fbbaa7d5",
+            "numero": 43,
+            "ordem": 42,
+            "frente": "Dada $X \\sim Exp(\\lambda)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = 6$",
+            "tags": [
+              "exponencial",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "98f80c77-a82e-48be-abb5-134bf9b65742",
+            "numero": 44,
+            "ordem": 43,
+            "frente": "A distribuição $Exp(\\lambda)$ equivale a qual caso particular da família Gama?",
+            "verso": "$X \\sim G(1,\\lambda)$",
+            "tags": [
+              "exponencial",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f8df9e43-7018-4686-9132-71b4963f39c7",
+            "numero": 45,
+            "ordem": 44,
+            "frente": "Se $X \\sim Exp(\\lambda)$, qual distribuição segue $Y = \\lambda X$?",
+            "verso": "$Y \\sim Exp(1)$",
+            "tags": [
+              "exponencial",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "13cfc982-043a-4d6a-97ee-fc5bce7c6679",
+            "numero": 46,
+            "ordem": 45,
+            "frente": "Se $X_1, \\dots, X_n \\stackrel{\\text{i.i.d.}}{\\sim} Exp(\\lambda)$, qual distribuição segue a soma $Y = \\sum_{i=1}^n X_i$?",
+            "verso": "$Y \\sim G(n,\\lambda)$",
+            "tags": [
+              "exponencial",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "65c9b201-0509-4434-9fd6-d0e70a6a3c4f",
+            "numero": 47,
+            "ordem": 46,
+            "frente": "Se $X_1, \\dots, X_n \\stackrel{\\text{i.i.d.}}{\\sim} Exp(\\lambda)$, qual distribuição segue o mínimo $Y = X_{(1)}$?",
+            "verso": "$Y \\sim Exp(n\\lambda)$",
+            "tags": [
+              "exponencial",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c4c28cb4-59d6-4e62-8f53-71d7ca415801",
+            "numero": 48,
+            "ordem": 47,
+            "frente": "Se $X_1, X_2 \\stackrel{\\text{i.i.d.}}{\\sim} Exp(\\lambda)$, qual distribuição segue a diferença $Y = X_1 - X_2$?",
+            "verso": "$Y \\sim La(0, 1/\\lambda)$",
+            "tags": [
+              "exponencial",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "bcafe133-8b60-4c05-b3e6-f26d24bbb33a",
+            "numero": 49,
+            "ordem": 48,
+            "frente": "Dada $X \\sim U(a,b)$, quais são a esperança $\\mathbb{E}(X)$ e a mediana $\\text{Med}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\text{Med}(X) = \\frac{a+b}{2}$",
+            "tags": [
+              "uniforme",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "74aeb857-2a08-4795-8608-41e4254fc436",
+            "numero": 50,
+            "ordem": 49,
+            "frente": "Dada $X \\sim U(a,b)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{(b-a)^2}{12}$",
+            "tags": [
+              "uniforme",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "3dc55a3a-e898-419b-b2b6-98d62f1ed55a",
+            "numero": 51,
+            "ordem": 50,
+            "frente": "Considere $X \\sim U(a,b)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{1}{b-a}I_{(a,b)}(x)$",
+            "tags": [
+              "uniforme",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ed4e77eb-636b-4677-87f5-a29d58dbebfa",
+            "numero": 52,
+            "ordem": 51,
+            "frente": "Considere $X \\sim U(a,b)$. Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = \\frac{x-a}{b-a}I_{[a,b)}(x) + I_{[b,\\infty)}(x)$",
+            "tags": [
+              "uniforme",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "68b69bdc-0181-42f3-a217-fbcf0236d65d",
+            "numero": 53,
+            "ordem": 52,
+            "frente": "Dada $X \\sim U(a,b)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\begin{cases} \\frac{e^{tb}-e^{ta}}{t(b-a)}, & \\text{se } t \\ne 0 \\\\ 1, & \\text{se } t = 0 \\end{cases}$",
+            "tags": [
+              "uniforme",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "489b1e6d-cf4f-43d4-ad36-eba2e660b0fc",
+            "numero": 54,
+            "ordem": 53,
+            "frente": "Dada $X \\sim U(a,b)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = 0$",
+            "tags": [
+              "uniforme",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4c192203-660a-40ae-996e-95f3b229953a",
+            "numero": 55,
+            "ordem": 54,
+            "frente": "Dada $X \\sim U(a,b)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = -\\frac{6}{5}$",
+            "tags": [
+              "uniforme",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "650df345-977e-4b3b-9151-01f92bb204c1",
+            "numero": 56,
+            "ordem": 55,
+            "frente": "Dada $X \\sim U(a,b)$, qual é o $k$-ésimo momento central $\\mathbb{E}[(X-\\mathbb{E}(X))^k]$?",
+            "verso": "$\\mathbb{E}[(X-\\mathbb{E}(X))^k] = \\frac{(b-a)^k}{2^k(k+1)}I_{\\{2,4,6,\\dots\\}}(k)$",
+            "tags": [
+              "uniforme",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ca182a78-497a-4ae8-8ce5-26091d8599aa",
+            "numero": 57,
+            "ordem": 56,
+            "frente": "Se $X \\sim U(0,1)$, qual distribuição segue $Y = -\\frac{\\ln X}{\\lambda}$?",
+            "verso": "$Y \\sim Exp(\\lambda)$",
+            "tags": [
+              "uniforme",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "05b10f97-ca29-4eb4-848c-1f64d2e95cd8",
+            "numero": 58,
+            "ordem": 57,
+            "frente": "Se $X \\sim U(0,1)$, qual distribuição segue $Y = 1 - X^{1/n}$?",
+            "verso": "$Y \\sim Beta(1,n)$",
+            "tags": [
+              "uniforme",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "059c401f-57a2-48f4-9ff6-5c418e15fdc0",
+            "numero": 59,
+            "ordem": 58,
+            "frente": "Se $X \\sim U(0,1)$, qual distribuição segue $Y = X^2$?",
+            "verso": "$Y \\sim Beta(1/2,1)$",
+            "tags": [
+              "uniforme",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4dd31fda-12a1-4033-b902-a11abd25af95",
+            "numero": 60,
+            "ordem": 59,
+            "frente": "Se $X_1, \\dots, X_n \\stackrel{\\text{i.i.d.}}{\\sim} U(0,1)$, quais distribuições seguem o mínimo $X_{(1)}$ e o máximo $X_{(n)}$?",
+            "verso": "$X_{(1)} \\sim Beta(1,n)$ e $X_{(n)} \\sim Beta(n,1)$",
+            "tags": [
+              "uniforme",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "92ab88e7-44f7-4725-a183-4f3a3d60fa5d",
+            "numero": 61,
+            "ordem": 60,
+            "frente": "Dada $X \\sim UD(a,b)$, quais são a esperança $\\mathbb{E}(X)$ e a mediana $\\text{Med}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\text{Med}(X) = \\frac{a+b}{2}$",
+            "tags": [
+              "uniforme-discreta",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ec69dc87-6aa1-46e8-b4b0-ee0b0bf7c9db",
+            "numero": 62,
+            "ordem": 61,
+            "frente": "Dada $X \\sim UD(a,b)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{(b-a+1)^2-1}{12}$",
+            "tags": [
+              "uniforme-discreta",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "436fbcb5-ae18-4b32-8ff2-55bd8759ee53",
+            "numero": 63,
+            "ordem": 62,
+            "frente": "Considere $X \\sim UD(a,b)$. Qual é a função de massa de probabilidade $\\mathbb{P}(X=x)$?",
+            "verso": "$\\mathbb{P}(X=x) = \\frac{1}{b-a+1}I_{\\{a,a+1,\\dots,b\\}}(x)$",
+            "tags": [
+              "uniforme-discreta",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "48027afa-1952-43a3-9d86-64f686518938",
+            "numero": 64,
+            "ordem": 63,
+            "frente": "Dada $X \\sim UD(a,b)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\frac{e^{at}-e^{(b+1)t}}{(b-a+1)(1-e^t)}$",
+            "tags": [
+              "uniforme-discreta",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1bdac458-fb03-446f-86c3-d6e7d8094733",
+            "numero": 65,
+            "ordem": 64,
+            "frente": "Dada $X \\sim UD(a,b)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = 0$",
+            "tags": [
+              "uniforme-discreta",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "db5ccb18-d874-4e1c-a8e8-b123b8a33c60",
+            "numero": 66,
+            "ordem": 65,
+            "frente": "Dada $X \\sim UD(a,b)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = -\\frac{6[(b-a+1)^2+1]}{5[(b-a+1)^2-1]}$",
+            "tags": [
+              "uniforme-discreta",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7f414fae-aa3f-4b14-bd96-404ad26e91c1",
+            "numero": 67,
+            "ordem": 66,
+            "frente": "A distribuição $\\text{Beta Binomial}(n-1,1,1)$ equivale a qual distribuição?",
+            "verso": "$X \\sim UD(1,n)$",
+            "tags": [
+              "uniforme-discreta",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a196acb4-96b9-4335-9240-252aecde832f",
+            "numero": 68,
+            "ordem": 67,
+            "frente": "Dada $X \\sim G_0(p)$ (Geométrica I, com $q = 1-p$), qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\frac{q}{p}$",
+            "tags": [
+              "geometrica-1",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b3d53758-7e91-4c60-acf2-9b89addd997f",
+            "numero": 69,
+            "ordem": 68,
+            "frente": "Dada $X \\sim G_0(p)$ (Geométrica I, com $q = 1-p$), qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{q}{p^2}$",
+            "tags": [
+              "geometrica-1",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "829f4c88-b98a-4e4e-8be2-467b6a09e191",
+            "numero": 70,
+            "ordem": 69,
+            "frente": "Considere $X \\sim G_0(p)$ (Geométrica I, com $q = 1-p$). Qual é a função de massa de probabilidade $\\mathbb{P}(X=x)$?",
+            "verso": "$\\mathbb{P}(X=x) = pq^x I_{\\{0,1,\\dots\\}}(x)$",
+            "tags": [
+              "geometrica-1",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "822cc619-35b0-41a5-bccc-c60f195ba492",
+            "numero": 71,
+            "ordem": 70,
+            "frente": "Considere $X \\sim G_0(p)$ (Geométrica I, com $q = 1-p$). Qual é a função de distribuição acumulada $F(x)$?",
+            "verso": "$F(x) = (1 - q^{\\lfloor x \\rfloor + 1})I_{[0,\\infty)}(x)$",
+            "tags": [
+              "geometrica-1",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2afb1435-5562-4056-9e5e-b6a822e1bf13",
+            "numero": 72,
+            "ordem": 71,
+            "frente": "Dada $X \\sim G_0(p)$ (Geométrica I, com $q = 1-p$), qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\frac{p}{1-qe^t}$, para $t < -\\ln q$.",
+            "tags": [
+              "geometrica-1",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "50ca48e7-8060-4ef3-b62b-dc78e3ca6bd3",
+            "numero": 73,
+            "ordem": 72,
+            "frente": "Dada $X \\sim G_0(p)$ (Geométrica I), qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = 0$",
+            "tags": [
+              "geometrica-1",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "65484cac-f0f1-4a1e-9730-bd3f0519b1a6",
+            "numero": 74,
+            "ordem": 73,
+            "frente": "Dada $X \\sim G_0(p)$ (Geométrica I, com $q = 1-p$), qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{2-p}{\\sqrt{q}}$",
+            "tags": [
+              "geometrica-1",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7dec774d-037e-4eb4-a57c-8d7bff18f8a7",
+            "numero": 75,
+            "ordem": 74,
+            "frente": "Dada $X \\sim G_0(p)$ (Geométrica I, com $q = 1-p$), qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = 6 + \\frac{p^2}{q}$",
+            "tags": [
+              "geometrica-1",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c5b67d4e-d688-44b9-95e0-f70c5e322cd7",
+            "numero": 76,
+            "ordem": 75,
+            "frente": "Se $X \\sim Exp(\\lambda)$, qual distribuição segue a parte inteira $Y = \\lfloor X \\rfloor$?",
+            "verso": "$Y \\sim G_0(1 - e^{-\\lambda})$",
+            "tags": [
+              "geometrica-1",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7615bb22-1d80-49aa-a085-c79e11239d99",
+            "numero": 77,
+            "ordem": 76,
+            "frente": "Se $X_1, \\dots, X_r \\stackrel{\\text{i.i.d.}}{\\sim} G_0(p)$, qual distribuição segue a soma $Y = \\sum_{i=1}^r X_i$?",
+            "verso": "$Y \\sim BN(r,p)$",
+            "tags": [
+              "geometrica-1",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "548a9f0d-878e-43b9-a24f-4fa6091f89a9",
+            "numero": 78,
+            "ordem": 77,
+            "frente": "Dada $X \\sim G_1(p)$ (Geométrica II, com $q = 1-p$), qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\frac{1}{p}$",
+            "tags": [
+              "geometrica-2",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a9ffd441-9006-4769-84ab-03ae0b1f0c03",
+            "numero": 79,
+            "ordem": 78,
+            "frente": "Dada $X \\sim G_1(p)$ (Geométrica II, com $q = 1-p$), qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{q}{p^2}$",
+            "tags": [
+              "geometrica-2",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "5a0d6da9-316e-418d-bcb3-9126e2ce52f7",
+            "numero": 80,
+            "ordem": 79,
+            "frente": "Considere $X \\sim G_1(p)$ (Geométrica II, com $q = 1-p$). Qual é a função de massa de probabilidade $\\mathbb{P}(X=x)$?",
+            "verso": "$\\mathbb{P}(X=x) = pq^{x-1}I_{\\{1,2,\\dots\\}}(x)$",
+            "tags": [
+              "geometrica-2",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "38f05c94-df66-4b6b-b18b-9053bd1b58c7",
+            "numero": 81,
+            "ordem": 80,
+            "frente": "Considere $X \\sim G_1(p)$ (Geométrica II, com $q = 1-p$). Qual é a função de distribuição acumulada $F(x)$?",
+            "verso": "$F(x) = (1 - q^{\\lfloor x \\rfloor})I_{[1,\\infty)}(x)$",
+            "tags": [
+              "geometrica-2",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7bd20f4f-0a60-4ea7-b468-e82d3b4a716e",
+            "numero": 82,
+            "ordem": 81,
+            "frente": "Dada $X \\sim G_1(p)$ (Geométrica II, com $q = 1-p$), qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\frac{pe^t}{1-qe^t}$, para $t < -\\ln q$.",
+            "tags": [
+              "geometrica-2",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "617e32c0-fcfd-475d-ae27-8802465dcc42",
+            "numero": 83,
+            "ordem": 82,
+            "frente": "Dada $X \\sim G_1(p)$ (Geométrica II), qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = 1$",
+            "tags": [
+              "geometrica-2",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "5360a304-ac88-4633-8df4-657a317ceadf",
+            "numero": 84,
+            "ordem": 83,
+            "frente": "Dada $X \\sim G_1(p)$ (Geométrica II, com $q = 1-p$), qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{2-p}{\\sqrt{q}}$",
+            "tags": [
+              "geometrica-2",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "49811f26-44db-4c58-b321-e698333a94b3",
+            "numero": 85,
+            "ordem": 84,
+            "frente": "Dada $X \\sim G_1(p)$ (Geométrica II, com $q = 1-p$), qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{6-6p+p^2}{q}$",
+            "tags": [
+              "geometrica-2",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "df6d0455-48ac-4ff1-931a-ce41e37f16f4",
+            "numero": 86,
+            "ordem": 85,
+            "frente": "Se $X_1, \\dots, X_n$ são independentes com $X_i \\sim G_1(p_i)$, qual distribuição segue o mínimo $Y = \\min_{i=1,\\dots,n}\\{X_i\\}$?",
+            "verso": "$Y \\sim G_1\\left(1 - \\prod_{i=1}^n (1-p_i)\\right)$",
+            "tags": [
+              "geometrica-2",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9fa1ee41-5375-4e44-859a-b8acaa0fb91e",
+            "numero": 87,
+            "ordem": 86,
+            "frente": "Dada $X \\sim G(\\alpha,\\beta)$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\frac{\\alpha}{\\beta}$",
+            "tags": [
+              "gama",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ac0eb039-04ce-4ba3-a439-cf2ab686dab3",
+            "numero": 88,
+            "ordem": 87,
+            "frente": "Dada $X \\sim G(\\alpha,\\beta)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{\\alpha}{\\beta^2}$",
+            "tags": [
+              "gama",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "e63ab2ec-1fc5-496d-9eaf-4948f84d5b12",
+            "numero": 89,
+            "ordem": 88,
+            "frente": "Considere $X \\sim G(\\alpha,\\beta)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{\\beta^\\alpha}{\\Gamma(\\alpha)}x^{\\alpha-1}e^{-\\beta x}I_{(0,\\infty)}(x)$",
+            "tags": [
+              "gama",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0ff6c25a-5e07-405d-bb2e-ebfd33a94bc5",
+            "numero": 90,
+            "ordem": 89,
+            "frente": "Dada $X \\sim G(\\alpha,\\beta)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\left(\\frac{\\beta}{\\beta-t}\\right)^\\alpha$, para $t < \\beta$.",
+            "tags": [
+              "gama",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "24ad85e3-c10d-469d-a81c-42ec9ffe6e0c",
+            "numero": 91,
+            "ordem": 90,
+            "frente": "Dada $X \\sim G(\\alpha,\\beta)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\begin{cases} \\frac{\\alpha-1}{\\beta}, & \\text{se } \\alpha \\ge 1 \\\\ 0, & \\text{c.c.} \\end{cases}$",
+            "tags": [
+              "gama",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "17fdb779-9c13-4c71-b1bd-710def209730",
+            "numero": 92,
+            "ordem": 91,
+            "frente": "Dada $X \\sim G(\\alpha,\\beta)$, qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\frac{\\Gamma(\\alpha+k)}{\\Gamma(\\alpha)\\beta^k}$",
+            "tags": [
+              "gama",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d1711bd3-040c-4ea8-a350-5ce1b87ecd68",
+            "numero": 93,
+            "ordem": 92,
+            "frente": "Dada $X \\sim G(\\alpha,\\beta)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{2}{\\sqrt{\\alpha}}$",
+            "tags": [
+              "gama",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "210e37dc-0d7c-413c-bc85-ab8dc3bc1ad1",
+            "numero": 94,
+            "ordem": 93,
+            "frente": "Dada $X \\sim G(\\alpha,\\beta)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{6}{\\alpha}$",
+            "tags": [
+              "gama",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "bcf76dcb-84f1-4a9e-96ae-30ea34fe3ac8",
+            "numero": 95,
+            "ordem": 94,
+            "frente": "A distribuição $G\\left(\\frac{n}{2}, \\frac{1}{2}\\right)$ equivale a qual distribuição?",
+            "verso": "$X \\sim \\chi^2_{(n)}$",
+            "tags": [
+              "gama",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "3cdf1fce-c15a-4371-be31-2b936ede96b9",
+            "numero": 96,
+            "ordem": 95,
+            "frente": "Se $X_1 \\sim G(\\alpha_1,\\beta)$ e $X_2 \\sim G(\\alpha_2,\\beta)$ são independentes, qual distribuição segue $Y = \\frac{X_1}{X_1+X_2}$?",
+            "verso": "$Y \\sim Beta(\\alpha_1,\\alpha_2)$",
+            "tags": [
+              "gama",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "aec14296-484f-4e24-9a7f-d9376de42272",
+            "numero": 97,
+            "ordem": 96,
+            "frente": "Dada $X \\sim \\chi^2_{(n)}$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = n$",
+            "tags": [
+              "qui-quadrado",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a095936b-c3c4-45ce-b45c-d36c765acb7a",
+            "numero": 98,
+            "ordem": 97,
+            "frente": "Dada $X \\sim \\chi^2_{(n)}$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = 2n$",
+            "tags": [
+              "qui-quadrado",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "eb51f71a-f97a-4c49-afbb-e798db4cb6da",
+            "numero": 99,
+            "ordem": 98,
+            "frente": "Considere $X \\sim \\chi^2_{(n)}$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{(1/2)^{n/2}}{\\Gamma(n/2)}x^{\\frac{n}{2}-1}e^{-\\frac{x}{2}}I_{(0,\\infty)}(x)$",
+            "tags": [
+              "qui-quadrado",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9127d76d-9314-49b0-b0bb-302a582111c0",
+            "numero": 100,
+            "ordem": 99,
+            "frente": "Dada $X \\sim \\chi^2_{(n)}$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = (1-2t)^{-n/2}$, para $t < \\frac{1}{2}$.",
+            "tags": [
+              "qui-quadrado",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b345a6ae-a71d-43d7-b4e0-3b5d5fade33d",
+            "numero": 101,
+            "ordem": 100,
+            "frente": "Dada $X \\sim \\chi^2_{(n)}$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\max\\{0, n-2\\}$",
+            "tags": [
+              "qui-quadrado",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a6aec24f-1559-498a-bdc4-70437132d7a6",
+            "numero": 102,
+            "ordem": 101,
+            "frente": "Dada $X \\sim \\chi^2_{(n)}$, qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = 2^k\\frac{\\Gamma(k + n/2)}{\\Gamma(n/2)}$",
+            "tags": [
+              "qui-quadrado",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f54b2468-88df-4970-93bf-524709ea8c37",
+            "numero": 103,
+            "ordem": 102,
+            "frente": "Se $X_1 \\sim \\chi^2_{(n_1)}$ e $X_2 \\sim \\chi^2_{(n_2)}$ são independentes, qual distribuição segue a soma $Z = X_1 + X_2$?",
+            "verso": "$Z \\sim \\chi^2_{(n_1+n_2)}$",
+            "tags": [
+              "qui-quadrado",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "55f474e1-60e6-44b2-afe7-f21e537e6aea",
+            "numero": 104,
+            "ordem": 103,
+            "frente": "Se $X_1 \\sim \\chi^2_{(n_1)}$ e $X_2 \\sim \\chi^2_{(n_2)}$ são independentes, qual distribuição segue $Y = \\frac{X_1/n_1}{X_2/n_2}$?",
+            "verso": "$Y \\sim F(n_1,n_2)$",
+            "tags": [
+              "qui-quadrado",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "04d28ecf-32c7-4f73-9b75-691533900b3d",
+            "numero": 105,
+            "ordem": 104,
+            "frente": "Dada $X \\sim t(n)$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\begin{cases} 0, & \\text{se } n > 1 \\\\ \\text{indefinido}, & \\text{c.c.} \\end{cases}$",
+            "tags": [
+              "t-student",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f3a33d86-cc62-4893-8d67-55b1edbe0c6c",
+            "numero": 106,
+            "ordem": 105,
+            "frente": "Dada $X \\sim t(n)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{n}{n-2}$, para $n > 2$.",
+            "tags": [
+              "t-student",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "530cf182-3713-4e87-8540-66f36dcfd1fa",
+            "numero": 107,
+            "ordem": 106,
+            "frente": "Considere $X \\sim t(n)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{\\Gamma(\\frac{n+1}{2})}{\\Gamma(\\frac{n}{2})\\sqrt{\\pi n}}\\left(1+\\frac{x^2}{n}\\right)^{-\\frac{n+1}{2}}I_{(-\\infty,\\infty)}(x)$",
+            "tags": [
+              "t-student",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7ab523f1-a7ec-47b2-a8ea-435fce9444be",
+            "numero": 108,
+            "ordem": 107,
+            "frente": "Dada $X \\sim t(n)$, quais são a moda $\\text{Mo}(X)$ e a mediana $\\text{Med}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\text{Med}(X) = 0$",
+            "tags": [
+              "t-student",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9fb18d5a-82ff-4e42-af54-a8f45ea89fcb",
+            "numero": 109,
+            "ordem": 108,
+            "frente": "Dada $X \\sim t(n)$, qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\frac{\\Gamma(\\frac{k+1}{2})\\Gamma(\\frac{n-k}{2})n^{k/2}}{\\sqrt{\\pi}\\Gamma(\\frac{n}{2})}I_{\\{2,4,6,\\dots\\}}(k)$, para $n > k$.",
+            "tags": [
+              "t-student",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f8f0b3f0-6905-4776-8a8d-91d7939d9095",
+            "numero": 110,
+            "ordem": 109,
+            "frente": "Dada $X \\sim t(n)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = 0$, para $n > 3$.",
+            "tags": [
+              "t-student",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "541696cd-565e-4287-a64b-9864d4180cc0",
+            "numero": 111,
+            "ordem": 110,
+            "frente": "Dada $X \\sim t(n)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{6}{n-4}$, para $n > 4$.",
+            "tags": [
+              "t-student",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7f496a08-727b-4711-b7d2-c032dbaf2011",
+            "numero": 112,
+            "ordem": 111,
+            "frente": "Se $X_1 \\sim N(0,1)$ e $X_2 \\sim \\chi^2_{(n)}$ são independentes, qual distribuição segue $Y = \\frac{X_1}{\\sqrt{X_2/n}}$?",
+            "verso": "$Y \\sim t(n)$",
+            "tags": [
+              "t-student",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "49b0d290-4610-4bbf-9fcb-876a268c579f",
+            "numero": 113,
+            "ordem": 112,
+            "frente": "A distribuição $t(1)$ equivale a qual distribuição?",
+            "verso": "$X \\sim Ca(0,1)$",
+            "tags": [
+              "t-student",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "292bacaf-1c56-4470-b122-b304f112c8f0",
+            "numero": 114,
+            "ordem": 113,
+            "frente": "Se $X \\sim t(n)$, qual distribuição segue $Y = X^2$?",
+            "verso": "$Y \\sim F(1,n)$",
+            "tags": [
+              "t-student",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "3e222841-adf1-4259-a0bf-852c39be560a",
+            "numero": 115,
+            "ordem": 114,
+            "frente": "Dada $X \\sim F(m,n)$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\frac{n}{n-2}$, para $n > 2$.",
+            "tags": [
+              "f-snedecor",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7ec586e1-3e71-453e-936a-3d3af1a0db0b",
+            "numero": 116,
+            "ordem": 115,
+            "frente": "Dada $X \\sim F(m,n)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{2n^2(m+n-2)}{m(n-2)^2(n-4)}$, para $n > 4$.",
+            "tags": [
+              "f-snedecor",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c1dd2ce9-c662-443f-89e2-f0d6a7c3f0d6",
+            "numero": 117,
+            "ordem": 116,
+            "frente": "Considere $X \\sim F(m,n)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{n^{n/2}m^{m/2}x^{\\frac{m}{2}-1}}{B(\\frac{m}{2},\\frac{n}{2})(n+mx)^{\\frac{n+m}{2}}}I_{(0,\\infty)}(x)$",
+            "tags": [
+              "f-snedecor",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "514fc44e-f533-4472-88a9-9040afe9f50c",
+            "numero": 118,
+            "ordem": 117,
+            "frente": "Dada $X \\sim F(m,n)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\frac{m(n-2)}{n(m+2)}$, para $m > 2$.",
+            "tags": [
+              "f-snedecor",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "026ee963-42f4-4fd4-b6e8-eaeb8f5c3f63",
+            "numero": 119,
+            "ordem": 118,
+            "frente": "Dada $X \\sim F(m,n)$, qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\frac{(n/m)^k\\Gamma(\\frac{m}{2}+k)\\Gamma(\\frac{n}{2}-k)}{\\Gamma(\\frac{m}{2})\\Gamma(\\frac{n}{2})}$, para $n > 2k$.",
+            "tags": [
+              "f-snedecor",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "6fab08ec-d10c-4452-82bd-0f6544a0171f",
+            "numero": 120,
+            "ordem": 119,
+            "frente": "Dada $X \\sim F(m,n)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{(2m+n-2)\\sqrt{8(n-4)}}{(n-6)\\sqrt{m(m+n-2)}}$, para $n > 6$.",
+            "tags": [
+              "f-snedecor",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b2e99c51-fc03-4b62-8887-2fe67df169f4",
+            "numero": 121,
+            "ordem": 120,
+            "frente": "Dada $X \\sim F(m,n)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{12[(n-2)^2(n-4)+m(m+n-2)(5n-22)]}{m(n-6)(n-8)(m+n-2)}$, para $n > 8$.",
+            "tags": [
+              "f-snedecor",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1d030cad-8f0e-4b67-8a68-5a60accef729",
+            "numero": 122,
+            "ordem": 121,
+            "frente": "Se $X \\sim F(m,n)$, qual distribuição segue o inverso $Y = X^{-1}$?",
+            "verso": "$Y \\sim F(n,m)$",
+            "tags": [
+              "f-snedecor",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9fa0aa4c-d425-436d-8352-51af5cfa7ea7",
+            "numero": 123,
+            "ordem": 122,
+            "frente": "Se $X \\sim F(m,n)$, qual distribuição segue $Y = \\frac{m(X/n)}{1 + m(X/n)}$?",
+            "verso": "$Y \\sim Beta\\left(\\frac{m}{2}, \\frac{n}{2}\\right)$",
+            "tags": [
+              "f-snedecor",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2c4a5be7-1177-4426-be1a-152770d25b86",
+            "numero": 124,
+            "ordem": 123,
+            "frente": "Se $X_1 \\sim G(\\alpha_1,\\beta_1)$ e $X_2 \\sim G(\\alpha_2,\\beta_2)$ são independentes, qual distribuição segue $Y = \\frac{\\alpha_2\\beta_1 X_1}{\\alpha_1\\beta_2 X_2}$?",
+            "verso": "$Y \\sim F(2\\alpha_1, 2\\alpha_2)$",
+            "tags": [
+              "f-snedecor",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "30a9b0eb-3f3d-461b-8a8f-528ad12ea151",
+            "numero": 125,
+            "ordem": 124,
+            "frente": "Dada $X \\sim Beta(a,b)$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\frac{a}{a+b}$",
+            "tags": [
+              "beta",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "45004e2b-1599-4e0a-bd93-2b020ae34863",
+            "numero": 126,
+            "ordem": 125,
+            "frente": "Dada $X \\sim Beta(a,b)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{ab}{(a+b)^2(a+b+1)}$",
+            "tags": [
+              "beta",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "124483da-0875-4000-8ea2-486d6464eceb",
+            "numero": 127,
+            "ordem": 126,
+            "frente": "Considere $X \\sim Beta(a,b)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{1}{B(a,b)}x^{a-1}(1-x)^{b-1}I_{(0,1)}(x)$",
+            "tags": [
+              "beta",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c9129fac-b96f-41da-8bab-ca414b0f4a75",
+            "numero": 128,
+            "ordem": 127,
+            "frente": "Dada $X \\sim Beta(a,b)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\begin{cases} \\frac{a-1}{a+b-2}, & \\text{se } a,b > 1 \\\\ 0, & \\text{se } a \\le 1,\\; b > 1 \\\\ 1, & \\text{se } a > 1,\\; b \\le 1 \\\\ 0 \\text{ e } 1, & \\text{se } a,b < 1 \\end{cases}$",
+            "tags": [
+              "beta",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "cd807023-8d06-4290-a67f-e0e12d8bf84f",
+            "numero": 129,
+            "ordem": 128,
+            "frente": "Dada $X \\sim Beta(a,b)$, qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\frac{\\Gamma(a+b)\\Gamma(a+k)}{\\Gamma(a+b+k)\\Gamma(a)}$",
+            "tags": [
+              "beta",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "66e7a49a-8879-46bc-82cd-a407d87bfa84",
+            "numero": 130,
+            "ordem": 129,
+            "frente": "Dada $X \\sim Beta(a,b)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{2(b-a)\\sqrt{a+b+1}}{(a+b+2)\\sqrt{ab}}$",
+            "tags": [
+              "beta",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "30ca6226-d8d9-4946-b76c-a02d285406ac",
+            "numero": 131,
+            "ordem": 130,
+            "frente": "Dada $X \\sim Beta(a,b)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{3(a+b+1)[2(a+b)^2+ab(a+b+6)]}{ab(a+b+2)(a+b+3)}$",
+            "tags": [
+              "beta",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "5d4bc8e1-5941-457b-a423-23fd0745aa8e",
+            "numero": 132,
+            "ordem": 131,
+            "frente": "Se $X \\sim Beta(a,b)$, qual distribuição segue $Y = 1 - X$?",
+            "verso": "$Y \\sim Beta(b,a)$",
+            "tags": [
+              "beta",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "282b4a0a-8b5f-4466-a7e3-04cfd580613b",
+            "numero": 133,
+            "ordem": 132,
+            "frente": "Se $X \\sim Beta(a,b)$, qual distribuição segue $Y = \\frac{X}{1-X}$?",
+            "verso": "$Y \\sim BP(a,b)$",
+            "tags": [
+              "beta",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a9a7abe4-cfb0-4518-8591-060ca1c76ed7",
+            "numero": 134,
+            "ordem": 133,
+            "frente": "Se $X \\sim Beta\\left(\\frac{n}{2},\\frac{m}{2}\\right)$, qual distribuição segue $Y = \\frac{mX}{n(1-X)}$?",
+            "verso": "$Y \\sim F(n,m)$",
+            "tags": [
+              "beta",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "03a0f9a3-d913-448b-962b-d44abf38e45d",
+            "numero": 135,
+            "ordem": 134,
+            "frente": "Se $X \\sim Beta(a,1)$, qual distribuição segue $Y = -\\ln X$?",
+            "verso": "$Y \\sim Exp(a)$",
+            "tags": [
+              "beta",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "026d5736-617d-4678-86f2-d82e0fbe1dc8",
+            "numero": 136,
+            "ordem": 135,
+            "frente": "Dada $X \\sim \\text{Hipergeo}(N,k,n)$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = n\\frac{k}{N}$",
+            "tags": [
+              "hipergeometrica",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "68d7661d-7673-41e2-a600-15e4e09e2bb1",
+            "numero": 137,
+            "ordem": 136,
+            "frente": "Dada $X \\sim \\text{Hipergeo}(N,k,n)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = n\\frac{k}{N}\\left(1-\\frac{k}{N}\\right)\\left(\\frac{N-n}{N-1}\\right)$",
+            "tags": [
+              "hipergeometrica",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a514c9bc-ebf0-436c-a748-e0b0e846e532",
+            "numero": 138,
+            "ordem": 137,
+            "frente": "Considere $X \\sim \\text{Hipergeo}(N,k,n)$. Qual é a função de massa de probabilidade $\\mathbb{P}(X=x)$?",
+            "verso": "$\\mathbb{P}(X=x) = \\frac{\\binom{k}{x}\\binom{N-k}{n-x}}{\\binom{N}{n}}I_{\\{\\max\\{0,n-(N-k)\\},\\dots,\\min\\{k,n\\}\\}}(x)$",
+            "tags": [
+              "hipergeometrica",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "69b6acdf-31ed-4fad-a2a0-78250457bc2d",
+            "numero": 139,
+            "ordem": 138,
+            "frente": "Dada $X \\sim \\text{Hipergeo}(N,k,n)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\begin{cases} \\left\\lfloor\\frac{(n+1)(k+1)}{N+2}\\right\\rfloor, & \\text{se } \\frac{(n+1)(k+1)}{N+2} \\notin \\mathbb{Z}^+ \\\\ \\frac{(n+1)(k+1)}{N+2} \\text{ e } \\frac{(n+1)(k+1)}{N+2}-1, & \\text{se } \\frac{(n+1)(k+1)}{N+2} \\in \\mathbb{Z}^+ \\end{cases}$",
+            "tags": [
+              "hipergeometrica",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1ffa0f00-ac1e-43e3-829b-e05a04aaa283",
+            "numero": 140,
+            "ordem": 139,
+            "frente": "A distribuição $\\text{Hipergeo}(N,k,1)$ equivale a qual distribuição?",
+            "verso": "$X \\sim \\text{Bernoulli}(k/N)$",
+            "tags": [
+              "hipergeometrica",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d2432d4d-a123-44fd-b184-2c271508a1ca",
+            "numero": 141,
+            "ordem": 140,
+            "frente": "Se $X \\sim \\text{Hipergeo}(N,k,n)$ com $p = k/N$, para qual distribuição $X$ converge em distribuição quando $N,k \\to \\infty$?",
+            "verso": "$X \\xrightarrow{d} \\text{Bin}(n,p)$",
+            "tags": [
+              "hipergeometrica",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "70fa19b4-0972-4f9f-9756-1cc1b9427270",
+            "numero": 142,
+            "ordem": 141,
+            "frente": "Dada $X \\sim BN(r,p)$ (com $q = 1-p$), qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\frac{rq}{p}$",
+            "tags": [
+              "binomial-negativa",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "98c712cd-599f-446e-98b6-0efad3d7dba7",
+            "numero": 143,
+            "ordem": 142,
+            "frente": "Dada $X \\sim BN(r,p)$ (com $q = 1-p$), qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{rq}{p^2}$",
+            "tags": [
+              "binomial-negativa",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "26bbbc19-ede3-479e-8ea5-6fd48cbe52d7",
+            "numero": 144,
+            "ordem": 143,
+            "frente": "Considere $X \\sim BN(r,p)$ (com $q = 1-p$). Qual é a função de massa de probabilidade $\\mathbb{P}(X=x)$?",
+            "verso": "$\\mathbb{P}(X=x) = \\frac{\\Gamma(r+x)}{x!\\Gamma(r)}p^r q^x I_{\\{0,1,\\dots\\}}(x)$",
+            "tags": [
+              "binomial-negativa",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "42cd7663-eb68-4c06-b698-d5a4bab77094",
+            "numero": 145,
+            "ordem": 144,
+            "frente": "Dada $X \\sim BN(r,p)$ (com $q = 1-p$), qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\left(\\frac{p}{1-qe^t}\\right)^r$, para $t < -\\ln q$.",
+            "tags": [
+              "binomial-negativa",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "aff3d170-f3e9-41e7-80ce-0669981b8166",
+            "numero": 146,
+            "ordem": 145,
+            "frente": "Dada $X \\sim BN(r,p)$ (com $q = 1-p$), qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\left\\lfloor\\frac{(r-1)q}{p}\\right\\rfloor I_{[1,\\infty)}(r)$",
+            "tags": [
+              "binomial-negativa",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "13f53f32-b963-4747-b8cb-eef5796c16b3",
+            "numero": 147,
+            "ordem": 146,
+            "frente": "Dada $X \\sim BN(r,p)$ (com $q = 1-p$), qual é o $k$-ésimo momento fatorial $\\mathbb{E}\\left[\\frac{X!}{(X-k)!}\\right]$?",
+            "verso": "$\\mathbb{E}\\left[\\frac{X!}{(X-k)!}\\right] = \\frac{(r+k-1)!q^k}{(r-1)!p^k}$",
+            "tags": [
+              "binomial-negativa",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "13b8823f-42f7-428a-abe7-a7ce7c37c769",
+            "numero": 148,
+            "ordem": 147,
+            "frente": "Dada $X \\sim BN(r,p)$ (com $q = 1-p$), qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{2-p}{\\sqrt{rq}}$",
+            "tags": [
+              "binomial-negativa",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7d9bbf80-b512-44d4-a22a-c56fd7094925",
+            "numero": 149,
+            "ordem": 148,
+            "frente": "Dada $X \\sim BN(r,p)$ (com $q = 1-p$), qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{p^2+6q}{rq}$",
+            "tags": [
+              "binomial-negativa",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "cca2ea4c-3c1d-412c-8524-0988c5942dec",
+            "numero": 150,
+            "ordem": 149,
+            "frente": "Se $X \\sim BN\\left(r,\\frac{\\lambda}{\\lambda+r}\\right)$, para qual distribuição $X$ converge em distribuição quando $r \\to \\infty$?",
+            "verso": "$X \\xrightarrow{d} Po(\\lambda)$",
+            "tags": [
+              "binomial-negativa",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "92a7e13b-b41b-4c54-b2b1-a354e8488bb9",
+            "numero": 151,
+            "ordem": 150,
+            "frente": "Dada $X \\sim Pa(r,p)$ (Pascal), qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\frac{r}{p}$",
+            "tags": [
+              "pascal",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "3b8f8f2f-0e50-4a89-800e-d2dc50303c79",
+            "numero": 152,
+            "ordem": 151,
+            "frente": "Dada $X \\sim Pa(r,p)$ (com $q = 1-p$), qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{rq}{p^2}$",
+            "tags": [
+              "pascal",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "741a05e5-45e3-447e-bc69-3ff0595ea16f",
+            "numero": 153,
+            "ordem": 152,
+            "frente": "Considere $X \\sim Pa(r,p)$ (com $q = 1-p$). Qual é a função de massa de probabilidade $\\mathbb{P}(X=x)$?",
+            "verso": "$\\mathbb{P}(X=x) = \\frac{\\Gamma(x)}{\\Gamma(r)(x-r)!}p^r q^{x-r}I_{\\{r,r+1,\\dots\\}}(x)$",
+            "tags": [
+              "pascal",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0f97ed2b-c870-4896-a201-a950a1f7446e",
+            "numero": 154,
+            "ordem": 153,
+            "frente": "Dada $X \\sim Pa(r,p)$ (com $q = 1-p$), qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\left(\\frac{pe^t}{1-qe^t}\\right)^r$, para $t < -\\ln q$.",
+            "tags": [
+              "pascal",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a88f1565-5d91-43f0-97dd-e9aed542c191",
+            "numero": 155,
+            "ordem": 154,
+            "frente": "Dada $X \\sim Pa(r,p)$, qual é o valor de $\\mathbb{E}\\left[\\frac{(X+k)!}{(X-1)!}\\right]$?",
+            "verso": "$\\mathbb{E}\\left[\\frac{(X+k)!}{(X-1)!}\\right] = \\frac{(k+r)!}{(r-1)!p^{k+1}}$",
+            "tags": [
+              "pascal",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1a219f06-5241-4c02-80be-799189c6cb1d",
+            "numero": 156,
+            "ordem": 155,
+            "frente": "Dada $X \\sim Pa(r,p)$ (com $q = 1-p$), qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{2-p}{\\sqrt{rq}}$",
+            "tags": [
+              "pascal",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "e263fc60-a2da-4359-b06e-b030ffc2319a",
+            "numero": 157,
+            "ordem": 156,
+            "frente": "Dada $X \\sim Pa(r,p)$ (com $q = 1-p$), qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{6-6p+p^2}{rq}$",
+            "tags": [
+              "pascal",
+              "discreta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0c2c4124-3201-461e-a9c8-71edf045c0bc",
+            "numero": 158,
+            "ordem": 157,
+            "frente": "A distribuição $Pa(1,p)$ equivale a qual distribuição?",
+            "verso": "$X \\sim G_1(p)$",
+            "tags": [
+              "pascal",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4de4e707-da12-4851-8221-af98eb54c794",
+            "numero": 159,
+            "ordem": 158,
+            "frente": "Dada $X \\sim LN(\\mu,\\sigma)$, qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = e^{k\\mu + \\frac{k^2\\sigma^2}{2}}$",
+            "tags": [
+              "log-normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7e65cf6c-7eea-4a62-ad63-70fb68846b41",
+            "numero": 160,
+            "ordem": 159,
+            "frente": "Dada $X \\sim LN(\\mu,\\sigma)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = e^{2\\mu+\\sigma^2}(e^{\\sigma^2}-1)$",
+            "tags": [
+              "log-normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "df16cc6b-6a43-4006-b3b9-210c2f95798b",
+            "numero": 161,
+            "ordem": 160,
+            "frente": "Considere $X \\sim LN(\\mu,\\sigma)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{1}{x\\sqrt{2\\pi\\sigma^2}}\\exp\\left\\{\\frac{-(\\ln x-\\mu)^2}{2\\sigma^2}\\right\\}I_{(0,\\infty)}(x)$",
+            "tags": [
+              "log-normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2d878788-f1d3-47e9-9f65-a0199d3c917f",
+            "numero": 162,
+            "ordem": 161,
+            "frente": "Dada $X \\sim LN(\\mu,\\sigma)$, qual é a mediana $\\text{Med}(X)$?",
+            "verso": "$\\text{Med}(X) = e^\\mu$",
+            "tags": [
+              "log-normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1f1de2b4-4b18-4b0c-ba88-2542eee91fcc",
+            "numero": 163,
+            "ordem": 162,
+            "frente": "Dada $X \\sim LN(\\mu,\\sigma)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = e^{\\mu-\\sigma^2}$",
+            "tags": [
+              "log-normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "6a3d880f-1ab0-49c0-bc00-a40d52107291",
+            "numero": 164,
+            "ordem": 163,
+            "frente": "Dada $X \\sim LN(\\mu,\\sigma)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = (e^{\\sigma^2}+2)\\sqrt{e^{\\sigma^2}-1}$",
+            "tags": [
+              "log-normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ae456856-e753-4bc5-9025-ee0f34ae9fe3",
+            "numero": 165,
+            "ordem": 164,
+            "frente": "Dada $X \\sim LN(\\mu,\\sigma)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = e^{4\\sigma^2}+2e^{3\\sigma^2}+3e^{2\\sigma^2}-6$",
+            "tags": [
+              "log-normal",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2eee2d6c-ce9c-44f7-9799-6d42320c48bf",
+            "numero": 166,
+            "ordem": 165,
+            "frente": "Se $X \\sim LN(\\mu,\\sigma)$, qual distribuição segue $Y = \\ln X$?",
+            "verso": "$Y \\sim N(\\mu,\\sigma^2)$",
+            "tags": [
+              "log-normal",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1eba77fa-ebe1-48f2-868b-89aac7997236",
+            "numero": 167,
+            "ordem": 166,
+            "frente": "Se $X_1, \\dots, X_n \\stackrel{\\text{i.i.d.}}{\\sim} LN(\\mu,\\sigma)$, qual distribuição segue o produto $Y = \\prod_{i=1}^n X_i$?",
+            "verso": "$Y \\sim LN(n\\mu,\\sqrt{n}\\sigma)$",
+            "tags": [
+              "log-normal",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c639e4c3-9fd5-4d88-a2b5-be83372f04f6",
+            "numero": 168,
+            "ordem": 167,
+            "frente": "Dada $X \\sim Ca(a,b)$, o que se pode afirmar sobre os momentos $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\text{indefinido}$, para todo $k \\in \\mathbb{N}$.",
+            "tags": [
+              "cauchy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a6448bd3-2809-45f8-a659-1f3978ae8e28",
+            "numero": 169,
+            "ordem": 168,
+            "frente": "Considere $X \\sim Ca(a,b)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{1}{\\pi b\\left[1+\\left(\\frac{x-a}{b}\\right)^2\\right]}I_{(-\\infty,\\infty)}(x)$",
+            "tags": [
+              "cauchy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0a9ac254-4a27-4bcb-a330-e5ec00d49578",
+            "numero": 170,
+            "ordem": 169,
+            "frente": "Considere $X \\sim Ca(a,b)$. Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = \\frac{1}{2} + \\frac{1}{\\pi}\\arctan\\left(\\frac{x-a}{b}\\right)$",
+            "tags": [
+              "cauchy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d8708666-bf53-403b-b50b-50b1b5a0eb69",
+            "numero": 171,
+            "ordem": 170,
+            "frente": "Dada $X \\sim Ca(a,b)$, qual é a função característica $\\varphi_X(t)$?",
+            "verso": "$\\varphi_X(t) = e^{iat - b|t|}$",
+            "tags": [
+              "cauchy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d2d18c47-c18e-478f-a12e-2c1683849436",
+            "numero": 172,
+            "ordem": 171,
+            "frente": "Dada $X \\sim Ca(a,b)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = a$",
+            "tags": [
+              "cauchy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9841b9e8-115d-45cf-8a6c-0e564d5ecd87",
+            "numero": 173,
+            "ordem": 172,
+            "frente": "Dada $X \\sim Ca(a,b)$, qual é a mediana $\\text{Med}(X)$?",
+            "verso": "$\\text{Med}(X) = a$",
+            "tags": [
+              "cauchy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "20f45002-4b31-4f36-a780-fbe929a28c37",
+            "numero": 174,
+            "ordem": 173,
+            "frente": "Se $X \\sim Ca(a,b)$, qual distribuição segue a transformação linear $Y = cX+d$?",
+            "verso": "$Y \\sim Ca(ac+d,\\; b|c|)$",
+            "tags": [
+              "cauchy",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7c425cd8-521a-410a-87b4-539e24a4b91f",
+            "numero": 175,
+            "ordem": 174,
+            "frente": "Se $X_1, \\dots, X_n$ são independentes com $X_i \\sim Ca(a_i,b_i)$, qual distribuição segue $Y = \\sum_{i=1}^n X_i$?",
+            "verso": "$Y \\sim Ca\\left(\\sum_{i=1}^n a_i,\\; \\sum_{i=1}^n b_i\\right)$",
+            "tags": [
+              "cauchy",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "197d4fb5-7cef-4be3-bdb9-1cec2b96c6ce",
+            "numero": 176,
+            "ordem": 175,
+            "frente": "Se $X \\sim Ca(0,1)$, qual distribuição segue $Y = \\frac{2X}{1-X^2}$?",
+            "verso": "$Y \\sim Ca(0,1)$",
+            "tags": [
+              "cauchy",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9a4b511f-5025-453a-85b9-0ba33a22f251",
+            "numero": 177,
+            "ordem": 176,
+            "frente": "Se $X \\sim Ca(0,b)$, qual distribuição segue o inverso $Y = 1/X$?",
+            "verso": "$Y \\sim Ca(0, 1/b)$",
+            "tags": [
+              "cauchy",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "6c2dc5ed-b005-43e8-93eb-ee489c9a811d",
+            "numero": 178,
+            "ordem": 177,
+            "frente": "Dada $X \\sim La(a,b)$, quais são a esperança $\\mathbb{E}(X)$, a mediana $\\text{Med}(X)$ e a moda $\\text{Mo}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\text{Med}(X) = \\text{Mo}(X) = a$",
+            "tags": [
+              "laplace",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d103ecf8-fd73-409a-b831-2a411ddb5713",
+            "numero": 179,
+            "ordem": 178,
+            "frente": "Dada $X \\sim La(a,b)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = 2b^2$",
+            "tags": [
+              "laplace",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "32e61ab2-396f-41c9-93d7-8881e885e331",
+            "numero": 180,
+            "ordem": 179,
+            "frente": "Considere $X \\sim La(a,b)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{1}{2b}e^{-\\frac{|x-a|}{b}}I_{(-\\infty,\\infty)}(x)$",
+            "tags": [
+              "laplace",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "fed5862f-1e63-4429-af9b-ce94e1c7bfea",
+            "numero": 181,
+            "ordem": 180,
+            "frente": "Considere $X \\sim La(a,b)$. Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = \\frac{1}{2}e^{\\frac{x-a}{b}}I_{(-\\infty,a)}(x) + \\left(1 - \\frac{1}{2}e^{-\\frac{x-a}{b}}\\right)I_{[a,\\infty)}(x)$",
+            "tags": [
+              "laplace",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0975ca4c-988b-410f-af56-eb6b2af5cfb6",
+            "numero": 182,
+            "ordem": 181,
+            "frente": "Dada $X \\sim La(a,b)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\frac{e^{at}}{1-(bt)^2}$, para $|t| < \\frac{1}{b}$.",
+            "tags": [
+              "laplace",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "dd067efc-b171-4ca4-a11b-ced2591df2fe",
+            "numero": 183,
+            "ordem": 182,
+            "frente": "Dada $X \\sim La(a,b)$, qual é o $k$-ésimo momento central $\\mathbb{E}[(X-\\mathbb{E}(X))^k]$?",
+            "verso": "$\\mathbb{E}[(X-\\mathbb{E}(X))^k] = k!b^k I_{\\{2,4,6,\\dots\\}}(k)$",
+            "tags": [
+              "laplace",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2baa898a-a6e6-41ad-966d-bd4e3f68adc8",
+            "numero": 184,
+            "ordem": 183,
+            "frente": "Dada $X \\sim La(a,b)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = 0$",
+            "tags": [
+              "laplace",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d3a0c0f6-ec09-4eaf-a2a7-0f95448d6cc2",
+            "numero": 185,
+            "ordem": 184,
+            "frente": "Dada $X \\sim La(a,b)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = 3$",
+            "tags": [
+              "laplace",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "3f49a40b-7c1d-4e0e-8fa0-880d8375472a",
+            "numero": 186,
+            "ordem": 185,
+            "frente": "Se $X \\sim La(a,b)$, qual distribuição segue a transformação linear $Y = cX+d$?",
+            "verso": "$Y \\sim La(ca+d,\\; |c|b)$",
+            "tags": [
+              "laplace",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "dc75adbf-5a6d-43fd-86b3-c122a040155a",
+            "numero": 187,
+            "ordem": 186,
+            "frente": "Se $X \\sim La(a,b)$, qual distribuição segue $Y = |X-a|$?",
+            "verso": "$Y \\sim Exp(1/b)$",
+            "tags": [
+              "laplace",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a4b12f76-ce47-42d6-8477-c72807d92104",
+            "numero": 188,
+            "ordem": 187,
+            "frente": "Se $X_1, X_2 \\stackrel{\\text{i.i.d.}}{\\sim} La(a,b)$, qual distribuição segue $Y = \\frac{|X_1-a|}{|X_2-a|}$?",
+            "verso": "$Y \\sim F(2,2)$",
+            "tags": [
+              "laplace",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ff3b0f9b-3b22-4347-af29-247a47cb3142",
+            "numero": 189,
+            "ordem": 188,
+            "frente": "Se $X_1, X_2 \\stackrel{\\text{i.i.d.}}{\\sim} U(0,1)$, qual distribuição segue $Y = \\ln(X_1/X_2)$?",
+            "verso": "$Y \\sim La(0,1)$",
+            "tags": [
+              "laplace",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "5a8b7fcd-ff08-40b9-bdc2-9b21896e90cc",
+            "numero": 190,
+            "ordem": 189,
+            "frente": "Se $X_1 \\mid X_2 \\sim N(a, X_2^2)$ e $X_2 \\sim Ray(b)$, qual é a distribuição marginal de $X_1$?",
+            "verso": "$X_1 \\sim La(a,b)$",
+            "tags": [
+              "laplace",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4aafceaf-247b-46d2-a58d-7410aab8f9ec",
+            "numero": 191,
+            "ordem": 190,
+            "frente": "Considere $X \\sim W_2(\\theta,\\lambda)$ (Weibull II). Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\left(\\frac{\\theta}{\\lambda}\\right)\\left(\\frac{x}{\\lambda}\\right)^{\\theta-1}\\exp\\left\\{-\\left(\\frac{x}{\\lambda}\\right)^\\theta\\right\\}I_{(0,\\infty)}(x)$",
+            "tags": [
+              "weibull-2",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b8a9dcef-ada4-4fce-9155-0107d1db1306",
+            "numero": 192,
+            "ordem": 191,
+            "frente": "Considere $X \\sim W_2(\\theta,\\lambda)$ (Weibull II). Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = \\left(1 - \\exp\\left\\{-\\left(\\frac{x}{\\lambda}\\right)^\\theta\\right\\}\\right)I_{[0,\\infty)}(x)$",
+            "tags": [
+              "weibull-2",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a029267e-4f06-4955-bef4-9507857c12f0",
+            "numero": 193,
+            "ordem": 192,
+            "frente": "Dada $X \\sim W_2(\\theta,\\lambda)$ (Weibull II), qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\lambda^k\\Gamma\\left(1+\\frac{k}{\\theta}\\right)$",
+            "tags": [
+              "weibull-2",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2b5695c5-7940-4c07-9b90-b800cfe2cc66",
+            "numero": 194,
+            "ordem": 193,
+            "frente": "Dada $X \\sim W_2(\\theta,\\lambda)$ (Weibull II), qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\lambda^2\\left[\\Gamma\\left(1+\\frac{2}{\\theta}\\right) - \\Gamma^2\\left(1+\\frac{1}{\\theta}\\right)\\right]$",
+            "tags": [
+              "weibull-2",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ce116ae2-4c82-4fe1-984c-aaaf26774c15",
+            "numero": 195,
+            "ordem": 194,
+            "frente": "Considere $X \\sim W_1(a,b)$ (Weibull I). Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = abx^{b-1}\\exp\\{-ax^b\\}I_{(0,\\infty)}(x)$",
+            "tags": [
+              "weibull-1",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "e9b0fd1d-d4b9-433c-b48d-ef217ab3ea1a",
+            "numero": 196,
+            "ordem": 195,
+            "frente": "Considere $X \\sim W_1(a,b)$ (Weibull I). Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = (1 - \\exp\\{-ax^b\\})I_{[0,\\infty)}(x)$",
+            "tags": [
+              "weibull-1",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "fefe32e4-92a7-4205-80db-6606e41af6f2",
+            "numero": 197,
+            "ordem": 196,
+            "frente": "Dada $X \\sim W_1(a,b)$ (Weibull I), qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = a^{-k/b}\\Gamma\\left(1+\\frac{k}{b}\\right)$",
+            "tags": [
+              "weibull-1",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0f55b8a8-b24c-4155-b2f3-a2b9ef12f807",
+            "numero": 198,
+            "ordem": 197,
+            "frente": "Dada $X \\sim W_1(a,b)$ (Weibull I), qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = a^{-2/b}\\left[\\Gamma\\left(1+\\frac{2}{b}\\right) - \\Gamma^2\\left(1+\\frac{1}{b}\\right)\\right]$",
+            "tags": [
+              "weibull-1",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c6c4c0c2-c0e3-4fbd-9a7b-d9fa670714d6",
+            "numero": 199,
+            "ordem": 198,
+            "frente": "Dada $X \\sim W_1(a,b)$ (Weibull I), qual é a mediana $\\text{Med}(X)$?",
+            "verso": "$\\text{Med}(X) = \\left(\\frac{\\ln 2}{a}\\right)^{1/b}$",
+            "tags": [
+              "weibull-1",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "26530f01-26f1-455e-b7ee-e8337b475e16",
+            "numero": 200,
+            "ordem": 199,
+            "frente": "Dada $X \\sim W_1(a,b)$ (Weibull I), qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\left(\\frac{b-1}{ab}\\right)^{1/b}$",
+            "tags": [
+              "weibull-1",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f60856de-d63b-4436-aa68-c55f9f33f836",
+            "numero": 201,
+            "ordem": 200,
+            "frente": "Dada $X \\sim W_1(a,b)$ (Weibull I), qual é o quantil $x_p$?",
+            "verso": "$x_p = \\left[-\\frac{\\ln(1-p)}{a}\\right]^{1/b}$",
+            "tags": [
+              "weibull-1",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "bd02b464-703f-4862-99ae-ed411b003921",
+            "numero": 202,
+            "ordem": 201,
+            "frente": "A distribuição $W_1(\\lambda,1)$ equivale a qual distribuição?",
+            "verso": "$X \\sim Exp(\\lambda)$",
+            "tags": [
+              "weibull-1",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "433a3a50-f03c-44c9-8205-df15ae20ee57",
+            "numero": 203,
+            "ordem": 202,
+            "frente": "A distribuição $Ray(\\beta)$ equivale a qual parametrização da Weibull I?",
+            "verso": "$X \\sim W_1\\left(\\frac{1}{2\\beta^2}, 2\\right)$",
+            "tags": [
+              "weibull-1",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c961f7e4-2c2e-4134-9a00-cb83e350887a",
+            "numero": 204,
+            "ordem": 203,
+            "frente": "Qual é a equivalência entre as parametrizações Weibull I e $W_2(\\theta,\\lambda)$?",
+            "verso": "$X \\sim W_1(\\lambda^{-\\theta}, \\theta) \\Leftrightarrow X \\sim W_2(\\theta,\\lambda)$",
+            "tags": [
+              "weibull-1",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "327bb377-1b65-4e24-9cb2-5150fbe90943",
+            "numero": 205,
+            "ordem": 204,
+            "frente": "Se $X \\sim W_1(a,b)$, qual distribuição segue $Y = -\\ln X$?",
+            "verso": "$Y \\sim Gum(b^{-1}\\ln a,\\; b^{-1})$",
+            "tags": [
+              "weibull-1",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "da4aa910-ea2c-4c9f-b383-4a90d848f9f3",
+            "numero": 206,
+            "ordem": 205,
+            "frente": "Considere $X \\sim Pareto(\\alpha,\\beta)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{\\alpha\\beta^\\alpha}{x^{\\alpha+1}}I_{(\\beta,\\infty)}(x)$",
+            "tags": [
+              "pareto",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "cd31b9ea-572b-49fc-9803-044c785d6342",
+            "numero": 207,
+            "ordem": 206,
+            "frente": "Considere $X \\sim Pareto(\\alpha,\\beta)$. Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = \\left(1 - \\left(\\frac{\\beta}{x}\\right)^\\alpha\\right)I_{[\\beta,\\infty)}(x)$",
+            "tags": [
+              "pareto",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9e6dd1c1-ebbd-41bd-b38d-7dd59096bea1",
+            "numero": 208,
+            "ordem": 207,
+            "frente": "Dada $X \\sim Pareto(\\alpha,\\beta)$, qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\begin{cases} \\frac{\\alpha\\beta^k}{\\alpha-k}, & \\text{se } \\alpha > k \\\\ \\infty, & \\text{c.c.} \\end{cases}$",
+            "tags": [
+              "pareto",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "3e1f6207-c658-4c04-8770-e0870dd0a252",
+            "numero": 209,
+            "ordem": 208,
+            "frente": "Dada $X \\sim Pareto(\\alpha,\\beta)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\begin{cases} \\frac{\\alpha\\beta^2}{(\\alpha-2)(\\alpha-1)^2}, & \\text{se } \\alpha > 2 \\\\ \\infty, & \\text{se } \\alpha \\in (1,2] \\end{cases}$",
+            "tags": [
+              "pareto",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f791dca3-b028-453f-9a90-101fb6b13f5e",
+            "numero": 210,
+            "ordem": 209,
+            "frente": "Dada $X \\sim Pareto(\\alpha,\\beta)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\beta$",
+            "tags": [
+              "pareto",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "cda3906e-64b8-47a0-8802-5dd20cbfcfe1",
+            "numero": 211,
+            "ordem": 210,
+            "frente": "Dada $X \\sim Pareto(\\alpha,\\beta)$, qual é a mediana $\\text{Med}(X)$?",
+            "verso": "$\\text{Med}(X) = \\beta\\sqrt[\\alpha]{2}$",
+            "tags": [
+              "pareto",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9eaa7d77-5379-43c3-9203-d72d1ee2c877",
+            "numero": 212,
+            "ordem": 211,
+            "frente": "Dada $X \\sim Pareto(\\alpha,\\beta)$, qual é o quantil $x_p$?",
+            "verso": "$x_p = \\frac{\\beta}{\\sqrt[\\alpha]{1-p}}$",
+            "tags": [
+              "pareto",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "8ecfdcef-fead-4606-a8cd-d6ad8e2fe010",
+            "numero": 213,
+            "ordem": 212,
+            "frente": "Dada $X \\sim Pareto(\\alpha,\\beta)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{2(\\alpha+1)}{\\alpha-3}\\sqrt{\\frac{\\alpha-2}{\\alpha}}$, para $\\alpha > 3$.",
+            "tags": [
+              "pareto",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2c39105d-0393-4577-b051-e46bed692521",
+            "numero": 214,
+            "ordem": 213,
+            "frente": "Dada $X \\sim Pareto(\\alpha,\\beta)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{6(\\alpha^3+\\alpha^2-6\\alpha-2)}{\\alpha(\\alpha-3)(\\alpha-4)}$, para $\\alpha > 4$.",
+            "tags": [
+              "pareto",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "384578a6-7a0c-43ee-8e40-1ad664a7a9d9",
+            "numero": 215,
+            "ordem": 214,
+            "frente": "Se $X_1, \\dots, X_n \\stackrel{\\text{i.i.d.}}{\\sim} Pareto(\\alpha,\\beta)$, qual distribuição segue o mínimo $Y = X_{(1)}$?",
+            "verso": "$Y \\sim Pareto(n\\alpha,\\beta)$",
+            "tags": [
+              "pareto",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c6590e18-3674-493f-a961-ec7e0f3a5946",
+            "numero": 216,
+            "ordem": 215,
+            "frente": "Se $X \\sim Pareto(\\alpha,\\beta)$, qual distribuição segue $Y = \\ln(X/\\beta)$?",
+            "verso": "$Y \\sim Exp(\\alpha)$",
+            "tags": [
+              "pareto",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "3a209030-0e38-41c5-ab75-6e72fbc1b450",
+            "numero": 217,
+            "ordem": 216,
+            "frente": "Se $X \\sim Pareto(\\alpha,\\beta)$, qual distribuição segue $Y = \\frac{X}{\\beta}-1$?",
+            "verso": "$Y \\sim BP(1,\\alpha)$",
+            "tags": [
+              "pareto",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "8377a186-adde-48c7-9a1d-e92c8ae5634e",
+            "numero": 218,
+            "ordem": 217,
+            "frente": "Dada $X \\sim Logistica(a,b)$, quais são a esperança $\\mathbb{E}(X)$, a mediana $\\text{Med}(X)$ e a moda $\\text{Mo}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\text{Med}(X) = \\text{Mo}(X) = a$",
+            "tags": [
+              "logistica",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "67cd3abf-f061-477e-ac5b-380b0062fe19",
+            "numero": 219,
+            "ordem": 218,
+            "frente": "Dada $X \\sim Logistica(a,b)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{(b\\pi)^2}{3}$",
+            "tags": [
+              "logistica",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4b55ccc6-ce44-4af7-83d9-d8251e68852a",
+            "numero": 220,
+            "ordem": 219,
+            "frente": "Considere $X \\sim Logistica(a,b)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{\\exp\\{-(x-a)/b\\}}{b(1+\\exp\\{-(x-a)/b\\})^2}I_{(-\\infty,\\infty)}(x)$",
+            "tags": [
+              "logistica",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "fd8e99c6-c8ef-4e30-838d-b29982e523ae",
+            "numero": 221,
+            "ordem": 220,
+            "frente": "Considere $X \\sim Logistica(a,b)$. Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = (1 + \\exp\\{-(x-a)/b\\})^{-1}$",
+            "tags": [
+              "logistica",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "bb859b0c-58f3-42d4-9b60-338d20a0fda8",
+            "numero": 222,
+            "ordem": 221,
+            "frente": "Dada $X \\sim Logistica(a,b)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = e^{at}B(1-bt, 1+bt)$",
+            "tags": [
+              "logistica",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7e1ec652-e40b-4105-a445-c2a8a334540a",
+            "numero": 223,
+            "ordem": 222,
+            "frente": "Dada $X \\sim Logistica(a,b)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = 0$",
+            "tags": [
+              "logistica",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "afc8a6d4-8d3c-4fdb-a2b8-6bc6db5fc5c6",
+            "numero": 224,
+            "ordem": 223,
+            "frente": "Dada $X \\sim Logistica(a,b)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = 1{,}2$",
+            "tags": [
+              "logistica",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d3995533-7a9c-4851-b4e2-0a87c8748693",
+            "numero": 225,
+            "ordem": 224,
+            "frente": "Se $X \\sim Logistica(a,b)$, qual distribuição segue a transformação linear $Y = cX+d$?",
+            "verso": "$Y \\sim Logistica(ca+d,\\; |c|b)$",
+            "tags": [
+              "logistica",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "58c1b840-babe-4497-be96-097d37549c67",
+            "numero": 226,
+            "ordem": 225,
+            "frente": "Se $X \\sim U(0,1)$, qual distribuição segue $Y = a + b(\\ln X - \\ln(1-X))$?",
+            "verso": "$Y \\sim Logistica(a,b)$",
+            "tags": [
+              "logistica",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "5b60176f-4694-444c-83ce-624379661f33",
+            "numero": 227,
+            "ordem": 226,
+            "frente": "Se $X \\sim Exp(1)$, qual distribuição segue $Y = a - b\\ln\\left(\\frac{e^{-X}}{1-e^{-X}}\\right)$?",
+            "verso": "$Y \\sim Logistica(a,b)$",
+            "tags": [
+              "logistica",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "e3d4826f-aee0-4798-ab3b-16af61c254ba",
+            "numero": 228,
+            "ordem": 227,
+            "frente": "Se $X_1, X_2 \\stackrel{\\text{i.i.d.}}{\\sim} Exp(1)$, qual distribuição segue $Y = a - b\\ln(X_1/X_2)$?",
+            "verso": "$Y \\sim Logistica(a,b)$",
+            "tags": [
+              "logistica",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "292f9ef3-fe1c-46ad-9f77-c5455798d9bc",
+            "numero": 229,
+            "ordem": 228,
+            "frente": "Dada $X \\sim GI(\\alpha,\\beta)$ (Gama Inversa), qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\frac{\\beta}{\\alpha-1}$, para $\\alpha > 1$.",
+            "tags": [
+              "gama-inversa",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4e6b3ebf-6d90-48cf-81e6-2643a667db47",
+            "numero": 230,
+            "ordem": 229,
+            "frente": "Dada $X \\sim GI(\\alpha,\\beta)$ (Gama Inversa), qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{\\beta^2}{(\\alpha-1)^2(\\alpha-2)}$, para $\\alpha > 2$.",
+            "tags": [
+              "gama-inversa",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b98e56fe-2b24-40a1-97cf-a2389b1eff3b",
+            "numero": 231,
+            "ordem": 230,
+            "frente": "Considere $X \\sim GI(\\alpha,\\beta)$ (Gama Inversa). Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{\\beta^\\alpha}{\\Gamma(\\alpha)}x^{-\\alpha-1}e^{-\\frac{\\beta}{x}}I_{(0,\\infty)}(x)$",
+            "tags": [
+              "gama-inversa",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d97ce6e3-3fdc-48e7-9732-535b169e0ff0",
+            "numero": 232,
+            "ordem": 231,
+            "frente": "Dada $X \\sim GI(\\alpha,\\beta)$ (Gama Inversa), qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\frac{\\beta}{\\alpha+1}$",
+            "tags": [
+              "gama-inversa",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "bfdc7d59-423a-460f-b40e-733b30b4c2b1",
+            "numero": 233,
+            "ordem": 232,
+            "frente": "Dada $X \\sim GI(\\alpha,\\beta)$ (Gama Inversa), qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\beta^k\\frac{\\Gamma(\\alpha-k)}{\\Gamma(\\alpha)}$, para $\\alpha > k$.",
+            "tags": [
+              "gama-inversa",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f07b166a-2326-4148-835b-4823d97ef2a9",
+            "numero": 234,
+            "ordem": 233,
+            "frente": "Se $X \\sim G(\\alpha,\\beta)$, qual distribuição segue o inverso $Y = 1/X$?",
+            "verso": "$Y \\sim GI(\\alpha,\\beta)$",
+            "tags": [
+              "gama-inversa",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b5970e26-d0b8-4afb-a858-2285e5e0d5e2",
+            "numero": 235,
+            "ordem": 234,
+            "frente": "Dada $X \\sim Tri(a,c,b)$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\frac{a+b+c}{3}$",
+            "tags": [
+              "triangular",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7ac0ef45-f168-48c8-b8ca-f3d81ddf553f",
+            "numero": 236,
+            "ordem": 235,
+            "frente": "Dada $X \\sim Tri(a,c,b)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{a^2+b^2+c^2-ac-ab-bc}{18}$",
+            "tags": [
+              "triangular",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "dc1f8a58-92ed-4278-aed8-79de69963086",
+            "numero": 237,
+            "ordem": 236,
+            "frente": "Dada $X \\sim Tri(a,c,b)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = c$",
+            "tags": [
+              "triangular",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "78ea5766-f0a2-484f-ab0f-228cc3160873",
+            "numero": 238,
+            "ordem": 237,
+            "frente": "Considere $X \\sim Tri(a,c,b)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{2(x-a)}{(b-a)(c-a)}I_{(a,c)}(x) + \\frac{2(b-x)}{(b-a)(b-c)}I_{[c,b)}(x)$",
+            "tags": [
+              "triangular",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "428e76b0-4891-4f76-b069-2b24d3ed6c96",
+            "numero": 239,
+            "ordem": 238,
+            "frente": "Considere $X \\sim Tri(a,c,b)$. Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = \\frac{(x-a)^2}{(b-a)(c-a)}I_{[a,c)}(x) + \\left(1 - \\frac{(b-x)^2}{(b-a)(b-c)}\\right)I_{[c,b)}(x) + I_{[b,\\infty)}(x)$",
+            "tags": [
+              "triangular",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0df155b9-2989-4f1b-8c38-6b9e34c492d9",
+            "numero": 240,
+            "ordem": 239,
+            "frente": "Dada $X \\sim Tri(a,c,b)$, qual é a mediana $\\text{Med}(X)$?",
+            "verso": "$\\text{Med}(X) = \\begin{cases} a + \\frac{\\sqrt{(b-a)(c-a)}}{\\sqrt{2}}, & \\text{se } c \\ge \\frac{a+b}{2} \\\\ b - \\frac{\\sqrt{(b-a)(b-c)}}{\\sqrt{2}}, & \\text{se } c \\le \\frac{a+b}{2} \\end{cases}$",
+            "tags": [
+              "triangular",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4275364c-ba22-41da-bf0a-75b1293e04d5",
+            "numero": 241,
+            "ordem": 240,
+            "frente": "Dada $X \\sim Tri(a,c,b)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\frac{2[(b-c)e^{at} - (b-a)e^{ct} + (c-a)e^{bt}]}{t^2(b-a)(c-a)(b-c)}$",
+            "tags": [
+              "triangular",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "e0e387fc-6a6c-490b-a4a4-c2e690ea93f9",
+            "numero": 242,
+            "ordem": 241,
+            "frente": "Dada $X \\sim Tri(a,c,b)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{\\sqrt{2}(a+b-2c)(2a-b-c)(a-2b+c)}{5(a^2+b^2+c^2-ab-ac-bc)^{3/2}}$",
+            "tags": [
+              "triangular",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f5232d50-63e6-4f03-8060-9f79e3ff614e",
+            "numero": 243,
+            "ordem": 242,
+            "frente": "Dada $X \\sim Tri(a,c,b)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = -\\frac{3}{5}$",
+            "tags": [
+              "triangular",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "8603366d-1f8b-45c8-aa5f-e031e1dceb73",
+            "numero": 244,
+            "ordem": 243,
+            "frente": "Se $X_1, X_2 \\stackrel{\\text{i.i.d.}}{\\sim} U(0,1)$, qual distribuição segue a média $Y = \\frac{X_1+X_2}{2}$?",
+            "verso": "$Y \\sim Tri(0, 1/2, 1)$",
+            "tags": [
+              "triangular",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "08a9c2e1-d607-40ec-b433-b073ce3c0842",
+            "numero": 245,
+            "ordem": 244,
+            "frente": "Se $X_1, X_2 \\stackrel{\\text{i.i.d.}}{\\sim} U(0,1)$, qual distribuição segue a diferença $Y = X_1 - X_2$?",
+            "verso": "$Y \\sim Tri(-1, 0, 1)$",
+            "tags": [
+              "triangular",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2fe9265d-f65e-43d2-92a5-536e93ad4a9c",
+            "numero": 246,
+            "ordem": 245,
+            "frente": "Dada $X \\sim Ray(\\sigma)$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\sigma\\sqrt{\\frac{\\pi}{2}}$",
+            "tags": [
+              "rayleigh",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ad2a390b-9cb2-46f8-93c4-01d5497a0df1",
+            "numero": 247,
+            "ordem": 246,
+            "frente": "Dada $X \\sim Ray(\\sigma)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{\\sigma^2(4-\\pi)}{2}$",
+            "tags": [
+              "rayleigh",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f7726f73-b8fc-44ea-a464-77ff0f654069",
+            "numero": 248,
+            "ordem": 247,
+            "frente": "Considere $X \\sim Ray(\\sigma)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{x}{\\sigma^2}\\exp\\left\\{-\\frac{x^2}{2\\sigma^2}\\right\\}I_{(0,\\infty)}(x)$",
+            "tags": [
+              "rayleigh",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2de81cc9-922d-4746-ac2c-c9b9324d8e92",
+            "numero": 249,
+            "ordem": 248,
+            "frente": "Considere $X \\sim Ray(\\sigma)$. Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = \\left(1 - \\exp\\left\\{-\\frac{x^2}{2\\sigma^2}\\right\\}\\right)I_{[0,\\infty)}(x)$",
+            "tags": [
+              "rayleigh",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b1cef9b2-7001-4a6d-a882-761b1450c8b5",
+            "numero": 250,
+            "ordem": 249,
+            "frente": "Dada $X \\sim Ray(\\sigma)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\sigma$",
+            "tags": [
+              "rayleigh",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9fc9f13b-0abf-47f4-9729-6ca56897a503",
+            "numero": 251,
+            "ordem": 250,
+            "frente": "Dada $X \\sim Ray(\\sigma)$, qual é a mediana $\\text{Med}(X)$?",
+            "verso": "$\\text{Med}(X) = \\sigma\\sqrt{\\ln 4}$",
+            "tags": [
+              "rayleigh",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f0fc0434-c9a2-4692-8e03-8d22daddf38b",
+            "numero": 252,
+            "ordem": 251,
+            "frente": "Dada $X \\sim Ray(\\sigma)$, qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = 2^{k/2}\\sigma^k\\Gamma\\left(\\frac{k}{2}+1\\right)$",
+            "tags": [
+              "rayleigh",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9f9af282-ecdf-4cfd-97cb-3b7d603f34ba",
+            "numero": 253,
+            "ordem": 252,
+            "frente": "Dada $X \\sim Ray(\\sigma)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{(\\pi-3)\\sqrt{\\pi/2}}{(2-\\pi/2)^{3/2}}$",
+            "tags": [
+              "rayleigh",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a8294107-318b-422c-94b9-9cbd2c6b784f",
+            "numero": 254,
+            "ordem": 253,
+            "frente": "Dada $X \\sim Ray(\\sigma)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{8 - 3\\pi^2/4}{(2-\\pi/2)^2} - 3$",
+            "tags": [
+              "rayleigh",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "23039956-b38c-4d5f-bb0a-3bd7058efc9c",
+            "numero": 255,
+            "ordem": 254,
+            "frente": "Se $X, Y \\stackrel{\\text{i.i.d.}}{\\sim} N(0,\\sigma^2)$, qual distribuição segue a norma $Z = \\sqrt{X^2+Y^2}$?",
+            "verso": "$Z \\sim Ray(\\sigma)$",
+            "tags": [
+              "rayleigh",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c786d429-89fa-4322-8f5d-99a829639228",
+            "numero": 256,
+            "ordem": 255,
+            "frente": "Se $X \\sim Exp(\\lambda)$, qual distribuição segue $Y = \\sqrt{X}$?",
+            "verso": "$Y \\sim Ray(1/\\sqrt{2\\lambda})$",
+            "tags": [
+              "rayleigh",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c641c8f9-9ac4-43b5-ba8f-2ce3159cbf38",
+            "numero": 257,
+            "ordem": 256,
+            "frente": "Se $X_1, \\dots, X_n \\stackrel{\\text{i.i.d.}}{\\sim} Ray(\\sigma)$, qual distribuição segue $Y = \\sum_{i=1}^n X_i^2$?",
+            "verso": "$Y \\sim G\\left(n,\\; \\frac{1}{2\\sigma^2}\\right)$",
+            "tags": [
+              "rayleigh",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "83f97464-183a-4cde-983f-17898e6d75d9",
+            "numero": 258,
+            "ordem": 257,
+            "frente": "Dada $X \\sim Gum(\\alpha,\\beta)$, qual é a esperança $\\mathbb{E}(X)$?",
+            "verso": "$\\mathbb{E}(X) = \\alpha + \\beta\\gamma$, com $\\gamma \\approx 0{,}5772$.",
+            "tags": [
+              "gumbel",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "cdce5523-7b07-42ba-a448-f03a241ec64b",
+            "numero": 259,
+            "ordem": 258,
+            "frente": "Dada $X \\sim Gum(\\alpha,\\beta)$, qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{\\beta^2\\pi^2}{6}$",
+            "tags": [
+              "gumbel",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a550f362-61b6-49e2-9440-d2ce76e22583",
+            "numero": 260,
+            "ordem": 259,
+            "frente": "Considere $X \\sim Gum(\\alpha,\\beta)$. Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{1}{\\beta}e^{-\\left[\\frac{x-\\alpha}{\\beta} + e^{-(x-\\alpha)/\\beta}\\right]}I_{(-\\infty,\\infty)}(x)$",
+            "tags": [
+              "gumbel",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "046ac9c5-e771-4aef-b745-1a449dfc92ae",
+            "numero": 261,
+            "ordem": 260,
+            "frente": "Considere $X \\sim Gum(\\alpha,\\beta)$. Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = e^{-e^{-(x-\\alpha)/\\beta}}$",
+            "tags": [
+              "gumbel",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ed8c7bcf-66e5-4016-bd5a-864d41e0e827",
+            "numero": 262,
+            "ordem": 261,
+            "frente": "Dada $X \\sim Gum(\\alpha,\\beta)$, qual é a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = e^{t\\alpha}\\Gamma(1-\\beta t)$",
+            "tags": [
+              "gumbel",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9925a132-78d2-4f6b-ae12-b57165bee641",
+            "numero": 263,
+            "ordem": 262,
+            "frente": "Dada $X \\sim Gum(\\alpha,\\beta)$, qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\alpha$",
+            "tags": [
+              "gumbel",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "3f821f0c-810a-42db-99ad-cb0bee93b61c",
+            "numero": 264,
+            "ordem": 263,
+            "frente": "Dada $X \\sim Gum(\\alpha,\\beta)$, qual é o quantil $x_p$?",
+            "verso": "$x_p = \\alpha - \\beta\\ln(-\\ln p)$",
+            "tags": [
+              "gumbel",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f4ade6ed-db04-4552-8fa0-bc01c3259c30",
+            "numero": 265,
+            "ordem": 264,
+            "frente": "Dada $X \\sim Gum(\\alpha,\\beta)$, qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) \\approx 1{,}14$",
+            "tags": [
+              "gumbel",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "039433c2-772f-454b-8434-2dea18a3d596",
+            "numero": 266,
+            "ordem": 265,
+            "frente": "Dada $X \\sim Gum(\\alpha,\\beta)$, qual é o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{12}{5}$",
+            "tags": [
+              "gumbel",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7e93e9de-f5d1-455b-8815-3506183d4740",
+            "numero": 267,
+            "ordem": 266,
+            "frente": "Se $X \\sim Gum(\\alpha,\\beta)$, qual distribuição segue $Y = e^{-(X-\\alpha)/\\beta}$?",
+            "verso": "$Y \\sim Exp(1)$",
+            "tags": [
+              "gumbel",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "70f18e86-f69d-4485-8d2e-8353970959cf",
+            "numero": 268,
+            "ordem": 267,
+            "frente": "Se $X \\sim Gum(\\alpha,\\beta)$, qual distribuição segue $Z = \\frac{X-\\alpha}{\\beta}$ e qual é o seu $k$-ésimo momento $\\mathbb{E}(Z^k)$?",
+            "verso": "$Z \\sim Gum(0,1)$ e $\\mathbb{E}(Z^k) = (-1)^k\\Gamma^{(k)}(1)$, para todo $k \\in \\mathbb{N}$.",
+            "tags": [
+              "gumbel",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b0c226c1-dbc7-463c-bda4-2e4064bb4a4d",
+            "numero": 269,
+            "ordem": 268,
+            "frente": "Considere $X \\sim BP(a,b)$ (Beta Prime). Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\frac{x^{a-1}}{B(a,b)(x+1)^{a+b}}I_{(0,\\infty)}(x)$",
+            "tags": [
+              "beta-prime",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "6f965924-6082-4be7-98e2-741b8fcdf100",
+            "numero": 270,
+            "ordem": 269,
+            "frente": "Dada $X \\sim BP(a,b)$ (Beta Prime), qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\frac{B(a+k, b-k)}{B(a,b)}$, para $b > k$.",
+            "tags": [
+              "beta-prime",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "682895e7-9cb2-44df-a8cf-0071f4e995ee",
+            "numero": 271,
+            "ordem": 270,
+            "frente": "Dada $X \\sim BP(a,b)$ (Beta Prime), qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{a(a+b-1)}{(b-2)(b-1)^2}$, para $b > 2$.",
+            "tags": [
+              "beta-prime",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "22b4af6a-ad3e-4a77-9f7b-2a7a9a6ba354",
+            "numero": 272,
+            "ordem": 271,
+            "frente": "Dada $X \\sim BP(a,b)$ (Beta Prime), qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\begin{cases} \\frac{a-1}{b+1}, & \\text{se } a \\ge 1 \\\\ 0, & \\text{c.c.} \\end{cases}$",
+            "tags": [
+              "beta-prime",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c3af06ab-2635-4b81-ae63-d56f99915787",
+            "numero": 273,
+            "ordem": 272,
+            "frente": "Dada $X \\sim BP(a,b)$ (Beta Prime), qual é o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{2(2a+b-1)}{b-3}\\sqrt{\\frac{b-2}{a(a+b-1)}}$, para $b > 3$.",
+            "tags": [
+              "beta-prime",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f4094fb8-a8cd-4d25-8c4e-a8a294a8a854",
+            "numero": 274,
+            "ordem": 273,
+            "frente": "Se $X \\sim BP(a,b)$, qual distribuição segue o inverso $Y = 1/X$?",
+            "verso": "$Y \\sim BP(b,a)$",
+            "tags": [
+              "beta-prime",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b6eb6bae-b1b3-4162-a51f-33f6846575e8",
+            "numero": 275,
+            "ordem": 274,
+            "frente": "Se $X \\sim F(a,b)$, qual distribuição segue $Y = \\frac{a}{b}X$?",
+            "verso": "$Y \\sim BP\\left(\\frac{a}{2}, \\frac{b}{2}\\right)$",
+            "tags": [
+              "beta-prime",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7731f096-edd0-4b0a-9a6a-e2338b85bda7",
+            "numero": 276,
+            "ordem": 275,
+            "frente": "Se $X_1 \\sim G(a_1,1)$ e $X_2 \\sim G(a_2,1)$ são independentes, qual distribuição segue a razão $Y = X_1/X_2$?",
+            "verso": "$Y \\sim BP(a_1,a_2)$",
+            "tags": [
+              "beta-prime",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "fa1d0b32-7a64-4f0d-ba8d-fadfb36cd230",
+            "numero": 277,
+            "ordem": 276,
+            "frente": "Considere $X \\sim Pow(\\alpha,\\beta)$ (Power). Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = \\beta\\frac{x^{\\beta-1}}{\\alpha^\\beta}I_{(0,\\alpha)}(x)$",
+            "tags": [
+              "power",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4f4f38a9-f4fe-4972-aeb8-64acd717f486",
+            "numero": 278,
+            "ordem": 277,
+            "frente": "Considere $X \\sim Pow(\\alpha,\\beta)$ (Power). Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = \\left(\\frac{x}{\\alpha}\\right)^\\beta I_{[0,\\alpha)}(x) + I_{[\\alpha,\\infty)}(x)$",
+            "tags": [
+              "power",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a7430254-39ae-4a3e-8796-fc1231b51a4d",
+            "numero": 279,
+            "ordem": 278,
+            "frente": "Dada $X \\sim Pow(\\alpha,\\beta)$ (Power), qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = \\frac{\\alpha^k\\beta}{\\beta+k}$",
+            "tags": [
+              "power",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "25a93c7d-b4ef-4573-b1c0-bc968ee28316",
+            "numero": 280,
+            "ordem": 279,
+            "frente": "Dada $X \\sim Pow(\\alpha,\\beta)$ (Power), qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = \\frac{\\alpha^2\\beta}{(\\beta+2)(\\beta+1)^2}$",
+            "tags": [
+              "power",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "db911710-5f65-4048-b531-2bf4d0dc766a",
+            "numero": 281,
+            "ordem": 280,
+            "frente": "Dada $X \\sim Pow(\\alpha,\\beta)$ (Power), qual é o quantil $x_p$?",
+            "verso": "$x_p = \\alpha p^{1/\\beta}$",
+            "tags": [
+              "power",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1905bb5a-87ac-442f-904d-dc67b482f20f",
+            "numero": 282,
+            "ordem": 281,
+            "frente": "Se $X \\sim U(0,1)$, qual distribuição segue $Y = \\alpha X^{1/\\beta}$?",
+            "verso": "$Y \\sim Pow(\\alpha,\\beta)$",
+            "tags": [
+              "power",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "e01fabff-3e89-4df4-91d2-68516e376707",
+            "numero": 283,
+            "ordem": 282,
+            "frente": "Considere $X \\sim Kum(a,b)$ (Kumaraswamy). Qual é a função densidade de probabilidade $f(x)$ de $X$?",
+            "verso": "$f(x) = abx^{a-1}(1-x^a)^{b-1}I_{(0,1)}(x)$",
+            "tags": [
+              "kumaraswamy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ea09a321-efc5-4484-82d4-e627632e9882",
+            "numero": 284,
+            "ordem": 283,
+            "frente": "Considere $X \\sim Kum(a,b)$ (Kumaraswamy). Qual é a função de distribuição acumulada $F(x)$ de $X$?",
+            "verso": "$F(x) = (1 - (1-x^a)^b)I_{(0,1)}(x) + I_{[1,\\infty)}(x)$",
+            "tags": [
+              "kumaraswamy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a5b62a6d-62a6-43c0-bcd6-e02be287fea1",
+            "numero": 285,
+            "ordem": 284,
+            "frente": "Dada $X \\sim Kum(a,b)$ (Kumaraswamy), qual é o $k$-ésimo momento $\\mathbb{E}(X^k)$?",
+            "verso": "$\\mathbb{E}(X^k) = bB\\left(1+\\frac{k}{a}, b\\right)$",
+            "tags": [
+              "kumaraswamy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "45600c47-a184-4fea-b5df-cf9f07b38ef6",
+            "numero": 286,
+            "ordem": 285,
+            "frente": "Dada $X \\sim Kum(a,b)$ (Kumaraswamy), qual é a variância $\\text{Var}(X)$?",
+            "verso": "$\\text{Var}(X) = bB\\left(1+\\frac{2}{a}, b\\right) - b^2 B\\left(1+\\frac{1}{a}, b\\right)^2$",
+            "tags": [
+              "kumaraswamy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "a71f0997-0572-43dd-ad52-4387ac7c57e6",
+            "numero": 287,
+            "ordem": 286,
+            "frente": "Dada $X \\sim Kum(a,b)$ (Kumaraswamy), qual é a moda $\\text{Mo}(X)$?",
+            "verso": "$\\text{Mo}(X) = \\left(\\frac{a-1}{ab-1}\\right)^{1/a}$",
+            "tags": [
+              "kumaraswamy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "3e1c39a6-9dd9-4411-8e4c-ac5ef63baa38",
+            "numero": 288,
+            "ordem": 287,
+            "frente": "Dada $X \\sim Kum(a,b)$ (Kumaraswamy), qual é a mediana $\\text{Med}(X)$?",
+            "verso": "$\\text{Med}(X) = (1 - 2^{-1/b})^{1/a}$",
+            "tags": [
+              "kumaraswamy",
+              "continua"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b550cf60-1971-4b80-b818-c19f6f25b175",
+            "numero": 289,
+            "ordem": 288,
+            "frente": "A distribuição $Kum(1,1)$ equivale a qual distribuição?",
+            "verso": "$X \\sim U(0,1)$",
+            "tags": [
+              "kumaraswamy",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9a2515cd-ffff-4d39-984b-dcd1121ea930",
+            "numero": 290,
+            "ordem": 289,
+            "frente": "Se $X \\sim Kum(a,1)$, qual distribuição segue $Y = 1-X$?",
+            "verso": "$Y \\sim Kum(1,a)$",
+            "tags": [
+              "kumaraswamy",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "5fc8bd9a-c6cf-44da-ba29-e4f4eeeb2a82",
+            "numero": 291,
+            "ordem": 290,
+            "frente": "Se $X \\sim Kum(a,1)$, qual distribuição segue $Y = -\\ln X$?",
+            "verso": "$Y \\sim Exp(a)$",
+            "tags": [
+              "kumaraswamy",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4c92a5c8-edac-4044-bb7b-536b4b5f41ef",
+            "numero": 292,
+            "ordem": 291,
+            "frente": "Se $X \\sim U(0,1)$, qual distribuição segue $Y = (1-(1-X)^{1/b})^{1/a}$?",
+            "verso": "$Y \\sim Kum(a,b)$",
+            "tags": [
+              "kumaraswamy",
+              "relacoes"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "00e00d94-77a5-47dc-bc82-b3339a8c0eca",
+            "numero": 293,
+            "ordem": 292,
+            "frente": "Como se define a variância $\\text{Var}(X)$ de uma variável aleatória $X$?",
+            "verso": "$\\text{Var}(X) = \\mathbb{E}[(X-\\mathbb{E}(X))^2] = \\mathbb{E}(X^2) - \\mathbb{E}^2(X)$",
+            "tags": [
+              "apendice",
+              "momentos"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "bcf69841-86ed-44c0-8028-b2f0a5c19ca7",
+            "numero": 294,
+            "ordem": 293,
+            "frente": "Como se define a função geradora de momentos $M_X(t)$?",
+            "verso": "$M_X(t) = \\mathbb{E}(e^{tX})$",
+            "tags": [
+              "apendice",
+              "momentos"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "e8a5e953-c705-40fb-944d-cd518ff51498",
+            "numero": 295,
+            "ordem": 294,
+            "frente": "Como se define a função característica $\\varphi_X(t)$?",
+            "verso": "$\\varphi_X(t) = \\mathbb{E}(e^{itX})$",
+            "tags": [
+              "apendice",
+              "momentos"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "23f420ad-8d29-47fe-a9d7-239346e65712",
+            "numero": 296,
+            "ordem": 295,
+            "frente": "Como se define o quantil $x_p$ e qual é a sua relação com a mediana $\\text{Med}(X)$?",
+            "verso": "$x_p = F^{-1}(p) \\Rightarrow \\text{Med}(X) = x_{1/2}$",
+            "tags": [
+              "apendice",
+              "momentos"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "51ddee3e-4536-43e7-a0d9-d24cf9c02279",
+            "numero": 297,
+            "ordem": 296,
+            "frente": "Como se define o coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X) = \\frac{\\mathbb{E}[(X-\\mathbb{E}(X))^3]}{\\text{Var}(X)^{3/2}}$",
+            "tags": [
+              "apendice",
+              "momentos"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "729c0393-6b2b-45b9-b841-3ec78d1efe63",
+            "numero": 298,
+            "ordem": 297,
+            "frente": "Como se classifica uma distribuição segundo o sinal do coeficiente de assimetria $A(X)$?",
+            "verso": "$A(X)<0$: cauda pesada à esquerda; $A(X)>0$: cauda pesada à direita; $A(X)=0$: simétrica.",
+            "tags": [
+              "apendice",
+              "momentos"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "9d632738-1924-4b48-bf7f-dd02b3ac3e60",
+            "numero": 299,
+            "ordem": 298,
+            "frente": "Como se define o excesso de curtose $K(X)$?",
+            "verso": "$K(X) = \\frac{\\mathbb{E}[(X-\\mathbb{E}(X))^4]}{\\text{Var}(X)^2} - 3$",
+            "tags": [
+              "apendice",
+              "momentos"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d8900ad6-ef7f-4cbf-8f7d-d84553c76da0",
+            "numero": 300,
+            "ordem": 299,
+            "frente": "Como se classifica uma distribuição segundo o sinal do excesso de curtose $K(X)$?",
+            "verso": "$K(X)<0$: platicúrtica; $K(X)>0$: leptocúrtica; $K(X)=0$: mesocúrtica.",
+            "tags": [
+              "apendice",
+              "momentos"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "ef71dfff-15a0-4a89-b9d9-75776589880f",
+            "numero": 301,
+            "ordem": 300,
+            "frente": "Qual é a propriedade recursiva geral de $\\Gamma(\\alpha+1)$?",
+            "verso": "$\\Gamma(\\alpha+1) = \\alpha\\Gamma(\\alpha)$",
+            "tags": [
+              "apendice",
+              "gama-beta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "c62e0e4f-8914-4180-9d20-f337a6e5ed68",
+            "numero": 302,
+            "ordem": 301,
+            "frente": "Qual é o valor de $\\Gamma(\\alpha+1)$ quando $\\alpha \\in \\mathbb{N}$?",
+            "verso": "$\\Gamma(\\alpha+1) = \\alpha!$",
+            "tags": [
+              "apendice",
+              "gama-beta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "38b70d9f-9334-40c0-a519-ec1013abedd7",
+            "numero": 303,
+            "ordem": 302,
+            "frente": "Qual é o resultado da integral $\\int_0^\\infty x^{\\alpha-1}e^{-\\beta x}\\,dx$ em função de $\\Gamma(\\alpha)$?",
+            "verso": "$\\int_0^\\infty x^{\\alpha-1}e^{-\\beta x}\\,dx = \\frac{\\Gamma(\\alpha)}{\\beta^\\alpha}$",
+            "tags": [
+              "apendice",
+              "gama-beta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "67651cce-ad6b-49d0-bfb9-277e5e5bcf1a",
+            "numero": 304,
+            "ordem": 303,
+            "frente": "Como se expressa a função Beta $B(a,b)$ em termos da função Gama?",
+            "verso": "$B(a,b) = \\frac{\\Gamma(a)\\Gamma(b)}{\\Gamma(a+b)}$",
+            "tags": [
+              "apendice",
+              "gama-beta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "b24b5d66-1992-4af8-9f25-41675e8b6109",
+            "numero": 305,
+            "ordem": 304,
+            "frente": "Qual é o resultado da integral $\\int_0^1 x^{a-1}(1-x)^{b-1}\\,dx$?",
+            "verso": "$\\int_0^1 x^{a-1}(1-x)^{b-1}\\,dx = B(a,b)$",
+            "tags": [
+              "apendice",
+              "gama-beta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "53582bd9-6572-45fd-bf16-587511f74141",
+            "numero": 306,
+            "ordem": 305,
+            "frente": "Qual é o resultado da integral $\\int_0^\\infty \\frac{x^{a-1}}{(x+1)^{a+b}}\\,dx$?",
+            "verso": "$\\int_0^\\infty \\frac{x^{a-1}}{(x+1)^{a+b}}\\,dx = B(a,b)$",
+            "tags": [
+              "apendice",
+              "gama-beta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "4251ef85-ba2c-43fe-aabe-74f23ef5c5f8",
+            "numero": 307,
+            "ordem": 306,
+            "frente": "Qual é a fórmula de $\\Gamma(\\alpha/2)$ para $\\alpha$ ímpar?",
+            "verso": "$\\Gamma\\left(\\frac{\\alpha}{2}\\right) = \\frac{\\sqrt{\\pi}(\\alpha-1)!}{2^{\\alpha-1}\\left(\\frac{\\alpha-1}{2}\\right)!}$",
+            "tags": [
+              "apendice",
+              "gama-beta"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0fe2915b-197d-4cc1-9dbc-d98e7e36c992",
+            "numero": 308,
+            "ordem": 307,
+            "frente": "Como se define o coeficiente binomial $\\binom{n}{x}$?",
+            "verso": "$\\binom{n}{x} = \\frac{n!}{x!(n-x)!}$",
+            "tags": [
+              "apendice",
+              "combinatoria"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "f32f5f33-dcfd-45ea-81e0-b1ab4464a802",
+            "numero": 309,
+            "ordem": 308,
+            "frente": "Qual é o resultado da soma do Binômio de Newton $\\sum_{i=0}^n \\binom{n}{i}a^i b^{n-i}$?",
+            "verso": "$\\sum_{i=0}^n \\binom{n}{i}a^i b^{n-i} = (a+b)^n$",
+            "tags": [
+              "apendice",
+              "combinatoria"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1493c7a5-8ac6-4892-bfe9-4744de9febdb",
+            "numero": 310,
+            "ordem": 309,
+            "frente": "Qual é a soma finita dos $n$ primeiros termos de uma progressão geométrica de termo inicial $a_1$ e razão $q$?",
+            "verso": "$S = \\frac{a_1(1-q^n)}{1-q}$",
+            "tags": [
+              "apendice",
+              "series"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "fc4ca2c3-d792-4b30-93b6-59f9fdfdb6c2",
+            "numero": 311,
+            "ordem": 310,
+            "frente": "Qual é a soma infinita de uma progressão geométrica de termo inicial $a_1$ e razão $q$ com $|q|<1$?",
+            "verso": "$S = \\frac{a_1}{1-q}$",
+            "tags": [
+              "apendice",
+              "series"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "28422060-78a8-4d6b-a1c8-fcb688adc971",
+            "numero": 312,
+            "ordem": 311,
+            "frente": "Qual é o resultado da série exponencial $\\sum_{i=0}^\\infty \\frac{a^i}{i!}$?",
+            "verso": "$\\sum_{i=0}^\\infty \\frac{a^i}{i!} = e^a$, para $a > 0$.",
+            "tags": [
+              "apendice",
+              "series"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "53f53b45-8b6e-49a0-807a-dba6c2d49750",
+            "numero": 313,
+            "ordem": 312,
+            "frente": "Qual é o valor do limite $\\lim_{n\\to\\infty}\\left(1 \\pm \\frac{a}{n}\\right)^{bn}$?",
+            "verso": "$\\lim_{n\\to\\infty}\\left(1 \\pm \\frac{a}{n}\\right)^{bn} = e^{\\pm ba}$",
+            "tags": [
+              "apendice",
+              "limites"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "54dd4d35-bc38-4c39-8551-f3c1ab6941ec",
+            "numero": 314,
+            "ordem": 313,
+            "frente": "Quais são os resultados dos somatórios de constante $\\sum_{i=1}^n c$ e $\\sum_{i=a}^b c$?",
+            "verso": "$\\sum_{i=1}^n c = nc$ e $\\sum_{i=a}^b c = c(b-a+1)$",
+            "tags": [
+              "apendice",
+              "somas"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "2f76491f-17ed-4af8-86b0-1f584a75bada",
+            "numero": 315,
+            "ordem": 314,
+            "frente": "Quais são os resultados dos somatórios $\\sum_{i=1}^n i$ e $\\sum_{i=a}^b i$?",
+            "verso": "$\\sum_{i=1}^n i = \\frac{n(n+1)}{2}$ e $\\sum_{i=a}^b i = \\frac{(a+b)(b-a+1)}{2}$",
+            "tags": [
+              "apendice",
+              "somas"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "d66b3e05-f616-4048-bb1e-391ec80466f2",
+            "numero": 316,
+            "ordem": 315,
+            "frente": "Qual é o resultado da soma dos quadrados $\\sum_{i=1}^n i^2$?",
+            "verso": "$\\sum_{i=1}^n i^2 = \\frac{n(n+1)(2n+1)}{6}$",
+            "tags": [
+              "apendice",
+              "somas"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "bc6d551f-0b2e-4822-a8bc-a6a5a9c1aaf4",
+            "numero": 317,
+            "ordem": 316,
+            "frente": "Qual é o resultado da soma dos cubos $\\sum_{i=1}^n i^3$?",
+            "verso": "$\\sum_{i=1}^n i^3 = \\left(\\frac{n(n+1)}{2}\\right)^2$",
+            "tags": [
+              "apendice",
+              "somas"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "25d8710b-31b9-45db-b0d0-61c0e3a4b7f1",
+            "numero": 318,
+            "ordem": 317,
+            "frente": "Qual é o resultado da soma das quartas potências $\\sum_{i=1}^n i^4$?",
+            "verso": "$\\sum_{i=1}^n i^4 = \\frac{n(n+1)(2n+1)(3n^2+3n-1)}{30}$",
+            "tags": [
+              "apendice",
+              "somas"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "6d887e01-2095-41c1-8346-4d3fb348f243",
+            "numero": 319,
+            "ordem": 318,
+            "frente": "Qual é o resultado do produtório $\\prod_{i=1}^n i$?",
+            "verso": "$\\prod_{i=1}^n i = n!$",
+            "tags": [
+              "apendice",
+              "produtorios"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "eb477409-004b-449e-888d-34c83ef08196",
+            "numero": 320,
+            "ordem": 319,
+            "frente": "Qual é o resultado do produtório de constante $\\prod_{i=1}^n c$?",
+            "verso": "$\\prod_{i=1}^n c = c^n$",
+            "tags": [
+              "apendice",
+              "produtorios"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "31d84ba2-3c46-41f6-a820-f6ef1c365e64",
+            "numero": 321,
+            "ordem": 320,
+            "frente": "Qual é o resultado do produtório $\\prod_{i=a}^b c^i$?",
+            "verso": "$\\prod_{i=a}^b c^i = c^{\\sum_{i=a}^b i}$",
+            "tags": [
+              "apendice",
+              "produtorios"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0fc3afa9-fc47-49be-b262-b1679bad00be",
+            "numero": 322,
+            "ordem": 321,
+            "frente": "Como se expressa $\\min(a,b)$ em função de módulo?",
+            "verso": "$\\min(a,b) = \\frac{a+b-|a-b|}{2}$",
+            "tags": [
+              "apendice",
+              "algebra"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "289aed53-5ddf-43be-a680-af6a2374a2fd",
+            "numero": 323,
+            "ordem": 322,
+            "frente": "Como se expressa $\\max(a,b)$ em função de módulo?",
+            "verso": "$\\max(a,b) = \\frac{a+b+|a-b|}{2}$",
+            "tags": [
+              "apendice",
+              "algebra"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "0c6616b3-8b77-4762-8c69-ee6b2648cc27",
+            "numero": 324,
+            "ordem": 323,
+            "frente": "Quais são os valores das séries $\\sum_{i=1}^\\infty \\frac{1}{i}$ e $\\sum_{i=1}^\\infty \\frac{1}{i^2}$?",
+            "verso": "$\\sum_{i=1}^\\infty \\frac{1}{i} = \\infty$ e $\\sum_{i=1}^\\infty \\frac{1}{i^2} = \\frac{\\pi^2}{6}$",
+            "tags": [
+              "apendice",
+              "series"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "1417dd5d-ec10-47d7-9fec-8ee76b1a4030",
+            "numero": 325,
+            "ordem": 324,
+            "frente": "Qual é o resultado da relação de Stifel $\\binom{n}{x} + \\binom{n}{x-1}$?",
+            "verso": "$\\binom{n}{x} + \\binom{n}{x-1} = \\binom{n+1}{x}$, para $n \\in \\mathbb{N}$ e $x \\in \\mathbb{Z}$.",
+            "tags": [
+              "apendice",
+              "combinatoria"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "21fe9182-4220-4cbc-ac93-56e945e3e4fc",
+            "numero": 326,
+            "ordem": 325,
+            "frente": "Qual é o resultado da soma $\\sum_{i=0}^n \\binom{k+i}{k}$?",
+            "verso": "$\\sum_{i=0}^n \\binom{k+i}{k} = \\binom{k+n+1}{k+1}$",
+            "tags": [
+              "apendice",
+              "combinatoria"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "db796348-b010-4563-8036-3d77dafae4d6",
+            "numero": 327,
+            "ordem": 326,
+            "frente": "Como se expressa o coeficiente binomial negativo $\\binom{-n}{x}$?",
+            "verso": "$\\binom{-n}{x} = (-1)^x\\binom{n+x-1}{x}$",
+            "tags": [
+              "apendice",
+              "combinatoria"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "7306bfc2-83df-424e-b915-43564417224f",
+            "numero": 328,
+            "ordem": 327,
+            "frente": "Qual é a aproximação de Stirling para $n!$?",
+            "verso": "$n! \\sim (2\\pi)^{1/2}e^{-n}n^{n+1/2}$",
+            "tags": [
+              "apendice",
+              "assintotica"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "253eac10-3859-4853-ba95-6b2efa68185b",
+            "numero": 329,
+            "ordem": 328,
+            "frente": "Qual é o resultado da identidade de Vandermonde $\\sum_{i=\\max\\{0,n-N_2\\}}^{\\min\\{N_1,n\\}}\\binom{N_1}{i}\\binom{N_2}{n-i}$?",
+            "verso": "$\\sum_{i=\\max\\{0,n-N_2\\}}^{\\min\\{N_1,n\\}}\\binom{N_1}{i}\\binom{N_2}{n-i} = \\binom{N_1+N_2}{n}$",
+            "tags": [
+              "apendice",
+              "combinatoria"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "37ea1621-b591-47f5-9dfd-600fdfe0aa61",
+            "numero": 330,
+            "ordem": 329,
+            "frente": "Qual é o resultado da série binomial negativa $\\sum_{i=0}^\\infty \\binom{-n}{i}x^i y^{-n-i}$ para $|x|<y$?",
+            "verso": "$\\sum_{i=0}^\\infty \\binom{-n}{i}x^i y^{-n-i} = (x+y)^{-n}$",
+            "tags": [
+              "apendice",
+              "series"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "03d6090d-f24b-4c7a-8b7f-603750328408",
+            "numero": 331,
+            "ordem": 330,
+            "frente": "Qual é a expansão multinomial de $\\left(\\sum_{i=1}^m a_i\\right)^n$?",
+            "verso": "$\\left(\\sum_{i=1}^m a_i\\right)^n = \\sum_{x_1+\\dots+x_m=n}\\frac{n!}{\\prod_{j=1}^m x_j!}\\prod_{j=1}^m a_j^{x_j}$",
+            "tags": [
+              "apendice",
+              "combinatoria"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          },
+          {
+            "id": "169b2996-3d37-4cff-a04d-5806d7ee6ead",
+            "numero": 332,
+            "ordem": 331,
+            "frente": "Como se decompõe a soma de quadrados $a_1(x-b_1)^2 + a_2(x-b_2)^2$?",
+            "verso": "$(a_1+a_2)(x-c)^2 + \\frac{a_1a_2}{a_1+a_2}(b_1-b_2)^2$, com $c = \\frac{a_1b_1+a_2b_2}{a_1+a_2}$.",
+            "tags": [
+              "apendice",
+              "algebra"
+            ],
+            "graficoFrente": null,
+            "graficoVerso": null
+          }
+        ],
+        "quizzes": []
+      }
+    ]
+  }
+}

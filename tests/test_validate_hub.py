@@ -48,7 +48,7 @@ class HubTest(unittest.TestCase):
         self.change(self.material, edit, "duplicado")
 
     def test_catalog(self):
-        for key, value in (("cardsCount", 99), ("quizzesCount", 0), ("downloadUrl", "../a"),
+        for key, value in (("cardsCount", 999999), ("quizzesCount", 999999), ("downloadUrl", "../a"),
                            ("minAppVersion", 1)):
             self.change(self.catalog, lambda data: data["items"][0].update({key: value}),
                         key)

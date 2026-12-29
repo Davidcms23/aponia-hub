@@ -1,10 +1,79 @@
 {
   "format": "aponia.catalog",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:00:00Z",
+  "generatedAt": "2026-12-29T19:08:53Z",
   "baseUrl": "https://davidcms23.github.io/aponia-hub",
-  "categories": ["Matemática", "Estatística"],
+  "categories": [
+    "Matemática",
+    "Estatística",
+    "Idiomas"
+  ],
   "items": [
+    {
+      "id": "resumo-das-distribuicoes",
+      "type": "material",
+      "name": "Resumo das Distribuições",
+      "description": "Flashcards de referência rápida sobre distribuições discretas e contínuas de probabilidade (esperança, variância, propriedades e fórmulas em LaTeX).",
+      "category": "Estatística",
+      "author": "Davidcms23",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-29",
+      "cardsCount": 332,
+      "quizzesCount": 0,
+      "subjects": [
+        {
+          "nome": "Resumo das Distribuições",
+          "sigla": "RD",
+          "modules": [
+            "Único"
+          ]
+        }
+      ],
+      "minAppVersion": "0.1.0",
+      "downloadUrl": "materials/resumo-das-distribuicoes/material.json",
+      "tags": [
+        "estatistica",
+        "probabilidade",
+        "distribuicoes",
+        "latex"
+      ]
+    },
+    {
+      "id": "4000-words",
+      "type": "material",
+      "name": "4000Words",
+      "description": "Vocabulário essencial de inglês organizado em 8 módulos progressivos, com flashcards e questões de Provação pareadas 1:1.",
+      "category": "Idiomas",
+      "author": "Davidcms23",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-29",
+      "cardsCount": 3961,
+      "quizzesCount": 3961,
+      "subjects": [
+        {
+          "nome": "4000Words",
+          "sigla": "WORD",
+          "modules": [
+            "Módulo 1",
+            "Módulo 2",
+            "Módulo 3",
+            "Módulo 4",
+            "Módulo 5",
+            "Módulo 6",
+            "Módulo 7",
+            "Módulo 8"
+          ]
+        }
+      ],
+      "minAppVersion": "0.1.0",
+      "downloadUrl": "materials/4000-words/material.json",
+      "tags": [
+        "ingles",
+        "vocabulario",
+        "4000words",
+        "idiomas"
+      ]
+    },
     {
       "id": "calculo-1-limites",
       "type": "material",
@@ -20,12 +89,18 @@
         {
           "nome": "Cálculo I — Limites",
           "sigla": "C1",
-          "modules": ["Noção Intuitiva e Limites Fundamentais"]
+          "modules": [
+            "Noção Intuitiva e Limites Fundamentais"
+          ]
         }
       ],
       "minAppVersion": "0.1.0",
       "downloadUrl": "materials/calculo-1-limites/material.json",
-      "tags": ["calculo", "limites", "matematica"]
+      "tags": [
+        "calculo",
+        "limites",
+        "matematica"
+      ]
     },
     {
       "id": "estatistica-fundamentos-demo",
@@ -42,17 +117,25 @@
         {
           "nome": "Estatística Descritiva",
           "sigla": "ED",
-          "modules": ["Medidas de Posição e Dispersão"]
+          "modules": [
+            "Medidas de Posição e Dispersão"
+          ]
         },
         {
           "nome": "Probabilidade Básica",
           "sigla": "PRB",
-          "modules": ["Eventos e Probabilidade Condicional"]
+          "modules": [
+            "Eventos e Probabilidade Condicional"
+          ]
         }
       ],
       "minAppVersion": "0.1.0",
       "downloadUrl": "profiles/estatistica-fundamentos-demo/profile.json",
-      "tags": ["estatistica", "probabilidade", "trilha"]
+      "tags": [
+        "estatistica",
+        "probabilidade",
+        "trilha"
+      ]
     }
   ]
 }
