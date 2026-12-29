@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#121316">
+  <title>Biblioteca Aponia</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./css/hub.css">
+  <script type="module" src="./js/hub.js"></script>
+</head>
+<body>
+  <header><nav aria-label="Biblioteca">
+    <strong><svg width="42" height="42" viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M13.5 22.6C8.4 22.6 4.8 19.8 4.4 16C7.6 15.6 10.8 17.8 13.5 22.6
+      M18.5 22.6C23.6 22.6 27.2 19.8 27.6 16C24.4 15.6 21.2 17.8 18.5 22.6
+      M14.8 22.4C10.2 21.4 7.2 15.8 8.6 10.4C11.4 11.6 13.8 15.2 14.8 22.4
+      M17.2 22.4C21.8 21.4 24.8 15.8 23.4 10.4C20.6 11.6 18.2 15.2 17.2 22.4
+      M16 22.4C12.2 18.2 12.2 10.6 16 6.2C19.8 10.6 19.8 18.2 16 22.4Z"/>
+    </svg>Biblioteca Aponia</strong>
+    <button id="guide">Como importar no Aponia</button>
+  </nav></header>
+  <main>
+    <div class="intro">
+      <div><h1>Acervo de estudos</h1>
+        <p>Explore os conteúdos e baixe o JSON para estudar offline no Aponia.</p>
+      </div>
+      <svg viewBox="0 0 300 110" aria-hidden="true" id="waves"></svg>
+    </div>
+    <label class="search">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+      </svg>
+      <input type="search" aria-label="Buscar no acervo" placeholder="Buscar no acervo" title="Nome, disciplina, módulo, tag ou autor">
+    </label>
+    <section class="filters" aria-label="Filtros">
+      <div role="group" aria-label="Tipo">
+        <button data-type="" aria-pressed="true">Todos</button>
+        <button data-type="material" aria-pressed="false">Materiais</button>
+        <button data-type="profile" aria-pressed="false">Perfis</button>
+      </div>
+      <select aria-label="Categoria"><option value="">Todas as categorias</option></select>
+    </section>
+    <p role="status">Carregando catálogo…</p>
+    <section id="results" aria-label="Pacotes disponíveis"></section>
+    <noscript>Ative o JavaScript para consultar o catálogo.</noscript>
+  </main>
+  <dialog aria-labelledby="title">
+    <form method="dialog"><button aria-label="Fechar">×</button></form>
+    <h2 id="title"></h2>
+    <div id="body" aria-live="polite"></div>
+  </dialog>
+  <template id="help">
+    <ol>
+      <li>Abra a prévia e escolha <b>Baixar JSON</b>.</li>
+      <li>No Aponia, abra <b>Perfil → Importar material / perfil</b>.</li>
+      <li>No Android, procure o arquivo em <b>Downloads</b>. No computador, abra a pasta em que salvou o JSON.</li>
+      <li>Confira a prévia, escolha o perfil de destino ou crie um novo e confirme a importação.</li>
+    </ol>
+    <p>Perfis compartilhados começam com progresso zerado. Ao atualizar um material já importado, escolha a opção de atualização para preservar o agendamento FSRS, o histórico e suas anotações.</p>
+  </template>
+</body>
+</html>
