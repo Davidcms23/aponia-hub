@@ -1,0 +1,12 @@
+{
+  "format": "aponia.ota",
+  "schemaVersion": 1,
+  "webVersion": "2026.12.29.1",
+  "nativeApiVersion": 1,
+  "minAppVersion": "0.1.0",
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.29.1.zip",
+  "sha256": "87ee37ac360a4574e1b2cf766549200458df1ac9bf599b4f8d38ced344e52d31",
+  "sizeBytes": 531423,
+  "releasedAt": "2026-12-29T19:40:47Z",
+  "notes": "Adiciona atalho para o site da Biblioteca Aponia no menu de Perfil."
+}
