@@ -2,7 +2,6 @@ import base64
 import hashlib
 import json
 from pathlib import Path
-import shutil
 import tempfile
 import unittest
 from zipfile import ZipFile
@@ -15,11 +14,23 @@ class HubTest(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name)
-        for folder in ("materials", "profiles"):
-            shutil.copytree(ROOT / folder, self.root / folder)
         self.catalog = self.root / "catalog.json"
-        shutil.copy(ROOT / "catalog.json", self.catalog)
-        self.material = self.root / "materials/calculo-1-limites/material.json"
+        self.material = self.root / "materials/teste/material.json"
+        self.material.parent.mkdir(parents=True)
+        cards = [dict(id=key, frente="Pergunta", verso="Resposta") for key in ("a", "b")]
+        quiz = dict(id="q", enunciado="Escolha", alternativas=["A", "B"], correta=0, cardIds=["a"])
+        module = dict(id="m", titulo="Base", cards=cards, quizzes=[quiz])
+        package = dict(format="aponia.material", schemaVersion=1, sourceId="teste",
+                       contentVersion="1.0.0", metadata=dict(title="Teste"),
+                       subject=dict(id="s", nome="Teste", modulos=[module]))
+        item = dict(id="teste", type="material", name="Teste", description="Teste",
+                    author="Autor", category="Geral", version="1.0.0", updatedAt="2026-12-29",
+                    minAppVersion="0.1.0", downloadUrl="materials/teste/material.json", tags=[],
+                    cardsCount=2, quizzesCount=1, subjects=[dict(nome="Teste", sigla="", modules=["Base"])])
+        catalog = dict(format="aponia.catalog", schemaVersion=1, generatedAt="2026-12-29T00:00:00Z",
+                       baseUrl=BASE, categories=["Geral"], items=[item])
+        self.material.write_text(json.dumps(package))
+        self.catalog.write_text(json.dumps(catalog))
 
     def change(self, path, edit, error):
         raw = path.read_text()
@@ -31,7 +42,10 @@ class HubTest(unittest.TestCase):
             validate(self.root)
         path.write_text(raw)
 
-    def test_examples(self):
+    def test_public_catalog(self):
+        validate(ROOT)
+
+    def test_fixture(self):
         validate(self.root)
 
     def test_links_and_answers(self):

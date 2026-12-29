@@ -9,8 +9,7 @@ Este documento define o contrato oficial entre o aplicativo **Aponia** (reposit�
 ```text
 aponia-hub/
 ├── index.html                        # Site estático (GitHub Pages)
-├── catalog/
-│   └── catalog.json                  # Índice público de materiais e perfis
+├── catalog.json                      # Índice público de materiais e perfis
 ├── materials/
 │   └── <slug>/
 │       └── material.json             # Pacote de material de estudo (aponia.material)
@@ -230,7 +229,7 @@ Ao importar um arquivo `aponia.profile`:
 
 ---
 
-## 7. Catálogo Público do Site (`catalog/catalog.json`)
+## 7. Catálogo Público do Site (`catalog.json`)
 
 Arquivo consumido pelo site estático do GitHub Pages (desenvolvido no `aponia-hub`) e preparado para consumo direto futuro dentro do aplicativo Aponia.
 
@@ -270,7 +269,7 @@ Arquivo consumido pelo site estático do GitHub Pages (desenvolvido no `aponia-h
 
 ### Regras para o Site (`aponia-hub`)
 - Cada item em `items[]` deve ter `type` igual a `"material"` ou `"profile"`.
-- `downloadUrl` pode ser relativa ao `baseUrl` (ex.: `"materials/calculo-1-limites/material.json"`) ou absoluta `https://...`.
+- `downloadUrl` deve ser relativa à raiz do Hub (ex.: `"materials/calculo-1-limites/material.json"`).
 - O site deve oferecer botão **Baixar JSON** com atributo `download` (ex.: `calculo-1-limites.aponia.json` ou `.json`) para facilitar a importação no navegador do Android.
 - Exibir claramente: categoria, autor, versão, contagem de cards e questões, disciplinas/módulos incluídos e versão mínima compatível do Aponia (`minAppVersion`).
 
@@ -320,9 +319,13 @@ Antes de qualquer `git push` no repositório público `aponia-hub`:
 
 ---
 
-## 10. Exemplos Prontos para Testes
+## 10. Acervo para testes
 
-Os exemplos completos e válidos para o desenvolvimento do site estão em:
-- [material-calculo-limites.json](./examples/material-calculo-limites.json)
-- [profile-estatistica-demo.json](./examples/profile-estatistica-demo.json)
-- [catalog.json](./examples/catalog.json)
+- [Catálogo público](../catalog.json)
+- [Resumo das Distribuições](../materials/resumo-das-distribuicoes/material.json)
+- [4000Words](../materials/4000-words/material.json)
+- [Tutoria](../profiles/tutoria/profile.json)
+
+Para reproduzir o perfil, execute na raiz do Hub
+`python3 scripts/export_tutoria.py ../projeto-tutoria/data > /tmp/tutoria.json`.
+Confira o diff, as permissões de distribuição e as versões antes de substituir o pacote.
