@@ -1,0 +1,28 @@
+# Segurança: chaves, segredos e dados pessoais (NUNCA versionar em repo público)
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+*.pfx
+.env
+.env.*
+*.secret
+secrets.*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+aponia-backup-*.json
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/
+*.swp
+*~

@@ -1,0 +1,58 @@
+{
+  "format": "aponia.catalog",
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T14:00:00Z",
+  "baseUrl": "https://davidcms23.github.io/aponia-hub",
+  "categories": ["Matemática", "Estatística"],
+  "items": [
+    {
+      "id": "calculo-1-limites",
+      "type": "material",
+      "name": "Cálculo I — Limites e Continuidade",
+      "description": "Material introdutório de exemplo com limites fundamentais, indeterminações e relações explícitas entre cards e questões.",
+      "category": "Matemática",
+      "author": "Comunidade Aponia",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-29",
+      "cardsCount": 3,
+      "quizzesCount": 4,
+      "subjects": [
+        {
+          "nome": "Cálculo I — Limites",
+          "sigla": "C1",
+          "modules": ["Noção Intuitiva e Limites Fundamentais"]
+        }
+      ],
+      "minAppVersion": "0.1.0",
+      "downloadUrl": "materials/calculo-1-limites/material.json",
+      "tags": ["calculo", "limites", "matematica"]
+    },
+    {
+      "id": "estatistica-fundamentos-demo",
+      "type": "profile",
+      "name": "Estatística — Fundamentos (Exemplo)",
+      "description": "Perfil compartilhável de demonstração com Estatística Descritiva e Probabilidade Básica.",
+      "category": "Estatística",
+      "author": "Comunidade Aponia",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-29",
+      "cardsCount": 3,
+      "quizzesCount": 3,
+      "subjects": [
+        {
+          "nome": "Estatística Descritiva",
+          "sigla": "ED",
+          "modules": ["Medidas de Posição e Dispersão"]
+        },
+        {
+          "nome": "Probabilidade Básica",
+          "sigla": "PRB",
+          "modules": ["Eventos e Probabilidade Condicional"]
+        }
+      ],
+      "minAppVersion": "0.1.0",
+      "downloadUrl": "profiles/estatistica-fundamentos-demo/profile.json",
+      "tags": ["estatistica", "probabilidade", "trilha"]
+    }
+  ]
+}
