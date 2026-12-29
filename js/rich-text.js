@@ -17,7 +17,9 @@ export function richText(text, depth = 0) {
       const el = document.createElement("span");
       const width = inline?.startsWith("$") ? 1 : 2;
       try {
-        window.katex.render(raw.slice(width, -width), el, {
+        // KaTeX exige uma base para o expoente de graus após espaço fino.
+        const tex = raw.slice(width, -width).replaceAll("\\,^{\\circ}", "\\,{}^{\\circ}");
+        window.katex.render(tex, el, {
           displayMode: Boolean(block), trust: false, throwOnError: false,
           strict: "ignore", maxSize: 20, maxExpand: 1000
         });

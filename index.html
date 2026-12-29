@@ -7,6 +7,8 @@
   <title>Biblioteca Aponia</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./css/hub.css">
+  <link rel="stylesheet" href="./vendor/katex/katex.min.css">
+  <script defer src="./vendor/katex/katex.min.js"></script>
   <script type="module" src="./js/hub.js"></script>
 </head>
 <body>
@@ -20,13 +22,14 @@
     </svg>Biblioteca Aponia</strong>
     <button id="guide">Como importar no Aponia</button>
   </nav></header>
-  <main>
+  <main id="catalog">
     <div class="intro">
-      <div><h1>Acervo de estudos</h1>
-        <p>Explore os conteúdos e baixe o JSON para estudar offline no Aponia.</p>
+      <div><h1>Acervo</h1>
+        <p>Materiais e perfis para estudar offline no Aponia.</p>
       </div>
       <svg viewBox="0 0 300 110" aria-hidden="true" id="waves"></svg>
     </div>
+    <div class="tools">
     <label class="search">
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
         <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
@@ -41,9 +44,14 @@
       </div>
       <select aria-label="Categoria"><option value="">Todas as categorias</option></select>
     </section>
+    </div>
     <p role="status">Carregando catálogo…</p>
     <section id="results" aria-label="Pacotes disponíveis"></section>
     <noscript>Ative o JavaScript para consultar o catálogo.</noscript>
+  </main>
+  <main id="item" hidden>
+    <a class="back" href="#/">← Voltar ao acervo</a>
+    <section id="page" aria-live="polite"></section>
   </main>
   <dialog aria-labelledby="title">
     <form method="dialog"><button aria-label="Fechar">×</button></form>
