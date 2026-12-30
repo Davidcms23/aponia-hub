@@ -21,7 +21,7 @@ export function scope(item) {
 
 export function label(item) {
   const label = node("div", undefined, "label " + item.type);
-  label.append(node("b", item.type === "profile" ? "Perfil completo" : "Material"),
+  label.append(node("b", item.type === "profile" ? "Coleção completa" : "Material"),
     node("span", item.category));
   return label;
 }

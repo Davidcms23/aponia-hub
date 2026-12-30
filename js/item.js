@@ -99,7 +99,7 @@ export function detailPage(item, data) {
       node("p", data.profile.descricao || item.description),
       node("p", "Tema " + (settings.tema || "padrão") + " · Acento " +
         (settings.acento === "padrao" ? "padrão" : settings.acento || "padrão")),
-      node("b", "O novo perfil começa com progresso zerado."));
+      node("b", "A nova coleção começa com progresso zerado."));
     page.append(plan, node("h2", "Disciplinas"), ...data.subjects.map(s => subjectView(s, true)));
   } else {
     page.append(node("p", item.description), subjectView(data.subject, false));

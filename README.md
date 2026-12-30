@@ -4,8 +4,8 @@ Repositório público de distribuição da **Biblioteca Aponia**, hospedado via 
 
 ## O que este repositório hospeda
 
-- **Site estático da Biblioteca Aponia** (raiz do repositório): catálogo navegável para buscar, inspecionar e baixar materiais e perfis de estudo prontos para importar no aplicativo Aponia (Desktop e Android).
-- **`catalog.json`**: índice estruturado de todos os materiais e perfis disponíveis no catálogo.
+- **Site estático da Biblioteca Aponia** (raiz do repositório): catálogo navegável para buscar, inspecionar e baixar materiais e coleções de estudo prontos para importar no aplicativo Aponia (Desktop e Android).
+- **`catalog.json`**: índice estruturado de todos os materiais e coleções disponíveis no catálogo.
 - **`materials/`**: pacotes individuais de disciplinas (`format: "aponia.material"`), com flashcards, questões de Provação, ordem pedagógica e relações explícitas `cardIds`.
 - **`profiles/`**: jornadas completas compartilháveis (`format: "aponia.profile"`), sempre com progresso individual zerado para que cada estudante evolua seu próprio personagem.
 - **`ota/`**: canal separado de atualizações assinadas da camada web do Aponia (`manifest.json`, `manifest.sig` Ed25519 e bundles `.zip` verificados por SHA-256).

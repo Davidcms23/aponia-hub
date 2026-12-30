@@ -2,12 +2,12 @@
 
 Trabalhe em uma branch de revisão. O site é servido diretamente da raiz pelo GitHub Pages com `.nojekyll`. Não há instalação de dependências nem compilação.
 
-## Materiais e perfis
+## Materiais e coleções
 
-1. No Aponia Desktop, exporte um material ou um perfil compartilhável. Confirme a autorização de distribuição, a licença e o nome público do autor. Revise o texto livre, inclusive as descrições. Nunca use o backup pessoal.
-2. Para um material, salve o JSON em `materials/<sourceId>/material.json`. Para um perfil, use `profiles/<sourceId>/profile.json`. Mantenha o identificador público e os IDs internos estáveis entre versões. Incremente `contentVersion` e mantenha a ordem pedagógica. Cada `cardIds` deve apontar para cards do mesmo módulo. Uma lista vazia usa a sequência padrão.
+1. No Aponia Desktop, exporte um material ou uma coleção compartilhável. Confirme a autorização de distribuição, a licença e o nome público do autor. Revise o texto livre, inclusive as descrições. Nunca use o backup pessoal.
+2. Para um material, salve o JSON em `materials/<sourceId>/material.json`. Para uma coleção, use `profiles/<sourceId>/profile.json`. Mantenha o identificador público e os IDs internos estáveis entre versões. Incremente `contentVersion` e mantenha a ordem pedagógica. Cada `cardIds` deve apontar para cards do mesmo módulo. Uma lista vazia usa a sequência padrão.
 3. Edite **`catalog.json` na raiz**. Atualize `generatedAt`, categorias e a entrada do pacote conforme os exemplos. Use `id` igual ao `sourceId`, `version` igual a `contentVersion`, `minAppVersion` (padrão 0.1.0), data, tipo, nome, descrição, autor, categoria, tags, totais de cards e questões, disciplinas com siglas e títulos de módulos. Use caminhos relativos à raiz do Hub em `downloadUrl`, sem barra inicial. Clientes externos devem resolver esses caminhos em relação à URL do catálogo.
-4. Execute as verificações abaixo. Baixe o JSON pela prévia e importe em um perfil de teste pelo menu **Perfil → Importar material / perfil**. Para uma atualização, confira a detecção do material anterior e a preservação das notas e do histórico.
+4. Execute as verificações abaixo. Baixe o JSON pela prévia e importe em uma coleção de teste pelo menu **Configurações → Importar material / coleção**. Para uma atualização, confira a detecção do material anterior e a preservação das notas e do histórico.
 
 ## Verificações na raiz do Hub
 
