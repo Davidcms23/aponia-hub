@@ -1,12 +1,12 @@
 {
   "format": "aponia.ota",
   "schemaVersion": 1,
-  "webVersion": "2026.12.29.7",
-  "nativeApiVersion": 1,
+  "webVersion": "2026.12.30.1",
+  "nativeApiVersion": 2,
   "minAppVersion": "0.1.0",
-  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.29.7.zip",
-  "sha256": "acf7e6acf8319384ee6662daf8da058fbd37f1603293e01415b8662669200b5d",
-  "sizeBytes": 765733,
-  "releasedAt": "2026-12-30T00:53:44Z",
-  "notes": "Modal de detalhes ao clicar na grade anual de Constância."
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.30.1.zip",
+  "sha256": "198893584b77724de4a8686011ce4cfc80a7f6e2a706e61ce789bb1e81a58498",
+  "sizeBytes": 770383,
+  "releasedAt": "2026-12-30T19:17:39Z",
+  "notes": "API nativa v2: nuvem Supabase opcional, gestão de matérias entre coleções, Perfil global, Explorar unificado, Curva FSRS e Top 5 no Plano."
 }

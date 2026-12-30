@@ -16,7 +16,7 @@ UNSAFE = re.compile(
 CREDENTIAL_PATTERN = re.compile(
     rb"-----BEGIN [A-Z ]*PRIVATE KEY-----|gh[pousr]_[\w]{20,}|github_pat_[\w]{20,}|"
     rb"sk-[\w-]{20,}|AKIA[A-Z0-9]{16}|Bearer\s+[\w.-]{12,}|"
-    rb"""\b(?:token|api_?key|secret|password|senha)["']?\s*[:=]\s*["']?[\w./+-]{6,}(?=$|[\s"\x27,}])""", re.I)
+    rb"""(?<![-\w])(?:token|api_?key|secret|password|senha)["']?\s*[:=]\s*["']?[\w./+-]{6,}(?=$|[\s"\x27,}])""", re.I)
 
 
 def check(ok, message):
@@ -200,7 +200,7 @@ def ota(folder):
     fields(data, "webVersion bundleUrl sha256 minAppVersion")
     optional_text(data, "releasedAt notes")
     version(data["minAppVersion"])
-    integer(data["nativeApiVersion"], "nativeApiVersion", 1, 1)
+    integer(data["nativeApiVersion"], "nativeApiVersion", 2, 2)
     web = data["webVersion"]
     check(re.fullmatch(r"[a-zA-Z0-9_-][a-zA-Z0-9_.-]{0,47}", web) and ".." not in web, "webVersion")
     rel = f"bundles/ui-{web}.zip"

@@ -93,14 +93,14 @@ class HubTest(unittest.TestCase):
             archive.writestr("index.html", "ok")
         manifest = ota / "manifest.json"
         manifest.write_text(json.dumps(dict(
-            format="aponia.ota", schemaVersion=1, webVersion="test", nativeApiVersion=1,
+            format="aponia.ota", schemaVersion=1, webVersion="test", nativeApiVersion=2,
             minAppVersion="0.1.0", bundleUrl=BASE + "/ota/bundles/ui-test.zip",
             sizeBytes=path.stat().st_size, sha256=hashlib.sha256(path.read_bytes()).hexdigest())))
         with self.assertRaises(FileNotFoundError):
             validate(self.root)
         (ota / "manifest.sig").write_bytes(base64.b64encode(bytes(64)))
         validate(self.root)
-        for key, value in (("sha256", "0"*64), ("sizeBytes", 1), ("nativeApiVersion", 2)):
+        for key, value in (("sha256", "0"*64), ("sizeBytes", 1), ("nativeApiVersion", 3)):
             self.change(manifest, lambda data: data.update({key: value}), key)
         with ZipFile(path, "a") as archive:
             archive.writestr(".hidden", "x")
