@@ -1,12 +1,12 @@
 {
   "format": "aponia.ota",
   "schemaVersion": 1,
-  "webVersion": "2026.12.30.2",
+  "webVersion": "2026.12.30.3",
   "nativeApiVersion": 2,
   "minAppVersion": "0.1.0",
-  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.30.2.zip",
-  "sha256": "d735843478b04b48ec87245ece608e7cbc32f838c8687459b832e816c9d53864",
-  "sizeBytes": 774228,
-  "releasedAt": "2026-12-30T20:14:08Z",
-  "notes": "Tela inicial com escrivania e orbes, conta no topo com mascotes e sync automático, física de orbes 1:1 em canvas e ambientação de Início e Perfil."
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.30.3.zip",
+  "sha256": "1c61c6a20f73cb498d6311d91bd69932fc703b22508a3c65cb63f058f5901084",
+  "sizeBytes": 777682,
+  "releasedAt": "2026-12-30T22:29:21Z",
+  "notes": "Moldura circular no perfil, divisórias limpas em Estudo e Provação, sync estilo Anki no topo, orbes menores em 3 fases e cores por material."
 }
