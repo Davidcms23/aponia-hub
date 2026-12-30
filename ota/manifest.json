@@ -1,12 +1,12 @@
 {
   "format": "aponia.ota",
   "schemaVersion": 1,
-  "webVersion": "2026.12.29.5",
+  "webVersion": "2026.12.29.6",
   "nativeApiVersion": 1,
   "minAppVersion": "0.1.0",
-  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.29.5.zip",
-  "sha256": "20b0f1103cb3436cae7da2b925f4d0ac0ed4c2020f97d7e051ada99f07ce7028",
-  "sizeBytes": 677842,
-  "releasedAt": "2026-12-29T23:38:09Z",
-  "notes": "Foto do Personagem, selo Nv. X com cor própria, até 3 medalhões em miniatura, destaque do Perfil e edição pessoal no Android."
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.29.6.zip",
+  "sha256": "74ffcc57ac68c1d57ef89230b1b22bafa8078d4df4b569db1e0a9c3d28faa321",
+  "sizeBytes": 764639,
+  "releasedAt": "2026-12-30T00:26:14Z",
+  "notes": "Reestruturação Perfil/Coleções, enquadramento de foto, cenário com 8 mascotes, títulos iluminados, atributos compactos e Constância anual."
 }
