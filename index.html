@@ -20,7 +20,10 @@
       M17.2 22.4C21.8 21.4 24.8 15.8 23.4 10.4C20.6 11.6 18.2 15.2 17.2 22.4
       M16 22.4C12.2 18.2 12.2 10.6 16 6.2C19.8 10.6 19.8 18.2 16 22.4Z"/>
     </svg>Biblioteca Aponia</strong>
-    <button id="guide">Como importar no Aponia</button>
+    <div class="nav-actions">
+      <button id="apk-btn" class="nav-apk" type="button">Baixar App</button>
+      <button id="guide" type="button">Como importar no Aponia</button>
+    </div>
   </nav></header>
   <main id="catalog">
     <div class="intro">
@@ -66,6 +69,34 @@
       <li>Confira a prévia, escolha a coleção de destino ou crie uma nova e confirme a importação.</li>
     </ol>
     <p>Coleções compartilhadas começam com progresso zerado. Ao atualizar um material já importado, escolha a opção de atualização para preservar o agendamento FSRS, o histórico e suas anotações.</p>
+  </template>
+  <template id="apk-modal">
+    <p class="apk-lead">Aponia para Android (arm64-v8a · v0.1.0). Entre com sua conta Aponia ou informe a senha de acesso para liberar o link temporário de download.</p>
+    <div class="apk-tabs" role="tablist" aria-label="Modo de verificação">
+      <button type="button" role="tab" data-apk-tab="account" aria-selected="true">Conta Aponia</button>
+      <button type="button" role="tab" data-apk-tab="code" aria-selected="false">Senha de acesso</button>
+    </div>
+    <form class="apk-form" autocomplete="off">
+      <div class="apk-panel" data-apk-panel="account">
+        <label class="apk-field">
+          <span>E-mail</span>
+          <input type="email" name="email" autocomplete="email" placeholder="voce@exemplo.com">
+        </label>
+        <label class="apk-field">
+          <span>Senha da conta</span>
+          <input type="password" name="acct" autocomplete="current-password" placeholder="Sua senha do Aponia">
+        </label>
+      </div>
+      <div class="apk-panel" data-apk-panel="code" hidden>
+        <label class="apk-field">
+          <span>Senha de acesso</span>
+          <input type="password" name="code" autocomplete="off" placeholder="XXXXXX-XXXXXX-XXXXXX-XXXXXX">
+        </label>
+      </div>
+      <button type="submit" class="download apk-submit">Liberar download do APK</button>
+      <p class="apk-status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="apk-result" hidden></div>
   </template>
 </body>
 </html>

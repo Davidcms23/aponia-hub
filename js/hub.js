@@ -1,3 +1,4 @@
+import { setupApkDownload } from "./apk.js";
 import { detailPage } from "./item.js";
 import { node, scope, label } from "./shared.js";
 
@@ -28,6 +29,11 @@ function openPanel(title) {
 find("#guide").onclick = () => {
   openPanel("Como importar no Aponia");
   body.append(find("#help").content.cloneNode(true));
+};
+find("#apk-btn").onclick = () => {
+  openPanel("Baixar Aponia (Android)");
+  body.append(find("#apk-modal").content.cloneNode(true));
+  setupApkDownload(body);
 };
 const normalize = text => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 
