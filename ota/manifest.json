@@ -1,12 +1,12 @@
 {
   "format": "aponia.ota",
   "schemaVersion": 1,
-  "webVersion": "2026.12.30.3",
+  "webVersion": "2026.12.30.4",
   "nativeApiVersion": 2,
   "minAppVersion": "0.1.0",
-  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.30.3.zip",
-  "sha256": "1c61c6a20f73cb498d6311d91bd69932fc703b22508a3c65cb63f058f5901084",
-  "sizeBytes": 777682,
-  "releasedAt": "2026-12-30T22:29:21Z",
-  "notes": "Moldura circular no perfil, divisórias limpas em Estudo e Provação, sync estilo Anki no topo, orbes menores em 3 fases e cores por material."
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.30.4.zip",
+  "sha256": "bef7f45a18f942ea3a39463abc9fb5317e4d1da18207fc4ed2d1c579b2dc50d4",
+  "sizeBytes": 778730,
+  "releasedAt": "2026-12-31T00:22:58Z",
+  "notes": "Biblioteca vs. Campo de Batalha no Início, hierarquia tonal, Radar mais legível, telemetria coerente e pluralização natural."
 }
