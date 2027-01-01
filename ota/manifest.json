@@ -1,12 +1,12 @@
 {
   "format": "aponia.ota",
   "schemaVersion": 1,
-  "webVersion": "2026.12.31.1",
+  "webVersion": "2027.01.01.1",
   "nativeApiVersion": 2,
   "minAppVersion": "0.1.0",
-  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2026.12.31.1.zip",
-  "sha256": "52bb1198911c2ca16cee5480b7241fa0f0ea89d475c17cc944e2d7e011bda4bb",
-  "sizeBytes": 780431,
-  "releasedAt": "2027-01-01T02:09:11Z",
-  "notes": "Corrige o volume base dos efeitos sonoros e adiciona controle de volume (0% a 100%) em Configurações."
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2027.01.01.1.zip",
+  "sha256": "3b78db7d27676d41ef8b0b7d9bb5dda1aea2e254cadf4e4ff892765fe87930b5",
+  "sizeBytes": 784755,
+  "releasedAt": "2027-01-01T03:45:37Z",
+  "notes": "Provação estritamente diária sem acúmulo, barra de XP do perfil em duas etapas, sons de conquista e efeito de evolução de nível."
 }
