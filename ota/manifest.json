@@ -1,12 +1,12 @@
 {
   "format": "aponia.ota",
   "schemaVersion": 1,
-  "webVersion": "2027.01.01.2",
+  "webVersion": "2027.01.01.3",
   "nativeApiVersion": 2,
   "minAppVersion": "0.1.0",
-  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2027.01.01.2.zip",
-  "sha256": "7a0f616dc76bf87f6cc4f87fea49b0bae3b2dd777455c2d18484c1729d058a5b",
-  "sizeBytes": 790394,
-  "releasedAt": "2027-01-01T05:40:04Z",
-  "notes": "Provação vinculada aos cards disponíveis no Estudo do dia (novos da cota e pendentes), liberada a qualquer momento sem acúmulo entre dias."
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2027.01.01.3.zip",
+  "sha256": "ce5c5d24a56e91ea7f0a306c4c2de2cb4c44f95dbeed69edf736355b58edb110",
+  "sizeBytes": 793666,
+  "releasedAt": "2027-01-01T08:54:34Z",
+  "notes": "Detalhes estruturados (i) para cards e questões/provações no Estudo, Provação e Explorar."
 }
