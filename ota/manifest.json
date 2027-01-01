@@ -1,12 +1,12 @@
 {
   "format": "aponia.ota",
   "schemaVersion": 1,
-  "webVersion": "2027.01.01.1",
+  "webVersion": "2027.01.01.2",
   "nativeApiVersion": 2,
   "minAppVersion": "0.1.0",
-  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2027.01.01.1.zip",
-  "sha256": "3b78db7d27676d41ef8b0b7d9bb5dda1aea2e254cadf4e4ff892765fe87930b5",
-  "sizeBytes": 784755,
-  "releasedAt": "2027-01-01T03:45:37Z",
-  "notes": "Provação estritamente diária sem acúmulo, barra de XP do perfil em duas etapas, sons de conquista e efeito de evolução de nível."
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2027.01.01.2.zip",
+  "sha256": "7a0f616dc76bf87f6cc4f87fea49b0bae3b2dd777455c2d18484c1729d058a5b",
+  "sizeBytes": 790394,
+  "releasedAt": "2027-01-01T05:40:04Z",
+  "notes": "Provação vinculada aos cards disponíveis no Estudo do dia (novos da cota e pendentes), liberada a qualquer momento sem acúmulo entre dias."
 }
