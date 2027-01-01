@@ -1,7 +1,7 @@
 {
   "format": "aponia.catalog",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T07:08:14Z",
+  "generatedAt": "2027-01-01T22:31:01Z",
   "baseUrl": "https://davidcms23.github.io/aponia-hub",
   "categories": [
     "Graduação",
@@ -70,11 +70,11 @@
       "id": "resumo-das-distribuicoes",
       "type": "material",
       "name": "Resumo das Distribuições",
-      "description": "Flashcards de referência rápida sobre distribuições discretas e contínuas de probabilidade (esperança, variância, propriedades e fórmulas em LaTeX).",
+      "description": "Flashcards de referência rápida sobre distribuições discretas e contínuas de probabilidade (esperança, variância, propriedades e fórmulas em LaTeX), com seção Mais informações (i) em todos os 332 cards.",
       "category": "Estatística",
       "author": "Davidcms23",
-      "version": "1.0.0",
-      "updatedAt": "2026-12-29",
+      "version": "1.1.0",
+      "updatedAt": "2027-01-01",
       "cardsCount": 332,
       "quizzesCount": 0,
       "subjects": [

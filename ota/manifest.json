@@ -1,12 +1,12 @@
 {
   "format": "aponia.ota",
   "schemaVersion": 1,
-  "webVersion": "2027.01.01.3",
+  "webVersion": "2027.01.01.4",
   "nativeApiVersion": 2,
   "minAppVersion": "0.1.0",
-  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2027.01.01.3.zip",
-  "sha256": "ce5c5d24a56e91ea7f0a306c4c2de2cb4c44f95dbeed69edf736355b58edb110",
-  "sizeBytes": 793666,
-  "releasedAt": "2027-01-01T08:54:34Z",
-  "notes": "Detalhes estruturados (i) para cards e questões/provações no Estudo, Provação e Explorar."
+  "bundleUrl": "https://davidcms23.github.io/aponia-hub/ota/bundles/ui-2027.01.01.4.zip",
+  "sha256": "207193db0baa98d9b1c8ff22632c676786efab3ddf6795048ba729afaf600441",
+  "sizeBytes": 793950,
+  "releasedAt": "2027-01-01T22:31:21Z",
+  "notes": "Modal (i) adaptado para materiais de exatas: rótulos RESPOSTA/RESUMO, pergunta de referência e seções técnicas."
 }
